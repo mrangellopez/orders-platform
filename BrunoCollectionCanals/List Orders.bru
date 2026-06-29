@@ -1,0 +1,19 @@
+meta {
+  name: List Orders
+  type: http
+  seq: 4
+}
+
+get {
+  url: http://0.0.0.0/orders/abc?pagination_token=123
+  body: none
+  auth: none
+}
+
+params:query {
+  pagination_token: 123
+}
+
+docs {
+  This request retrieves a list of users from the JSONPlaceholder API.
+}
