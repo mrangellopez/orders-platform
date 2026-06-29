@@ -21,7 +21,7 @@ _postgis = PostgisDB(
     max_num_connections=SETTINGS.MAX_NUM_PG_DB_CONNECTIONS_PER_WORKER
 )
 
-_geocoding_service_client = GeocodingServiceClient(base_url=SETTINGS.GEOCODING_HOST)
+_geocoding_service_client = GeocodingServiceClient(base_url=SETTINGS.GEOCODING_SERVICE_HOST)
 _payments_service_client = PaymentsServiceClient()
 
 

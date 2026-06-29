@@ -36,7 +36,7 @@ CREATE TABLE IF NOT EXISTS orders (
     warehouse_id uuid REFERENCES warehouses(warehouse_id),  -- chosen at fulfillment
     payment_id uuid REFERENCES payments(payment_id),
     delivery_address TEXT NOT NULL,
-    location geography(Point, 4326) NOT NULL,
+    delivery_coordinates geography(Point, 4326) NOT NULL,
     created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 

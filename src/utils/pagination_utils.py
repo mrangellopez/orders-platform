@@ -6,24 +6,16 @@ from typing import Tuple, Dict, Any
 
 from src.config.exceptions import InvalidOrdersPaginationTokenException
 
-def pagination_token_to_timestamptz(pagination_token: str) -> tuple[str, datetime]:
+def get_payload_from_pagination_token(pagination_token: str) -> dict[str, Any]:
     try:
         json_bytes = base64.urlsafe_b64decode(pagination_token.encode('utf-8'))
-        data = json.loads(json_bytes.decode('utf-8'))
-
-        # Parse the ISO format string back into a datetime object
-        dt_obj = datetime.fromisoformat(data["ts"])
-
-        return data["pk"], dt_obj
+        payload = json.loads(json_bytes.decode('utf-8'))
+        return payload
     except Exception:
         raise InvalidOrdersPaginationTokenException
 
 
-def timestamptz_to_pagination_token(primary_key: str, timestamp: datetime) -> str:
-    data: dict[str, Any] = {
-        "pk": primary_key,
-        "ts": timestamp.isoformat()
-    }
+def get_pagination_token_from_payload(payload: dict[str, Any]) -> str:
     # Convert dict to JSON string, encode as bytes, then Base64 encode
-    json_bytes = json.dumps(data).encode('utf-8')
+    json_bytes = json.dumps(payload).encode('utf-8')
     return base64.urlsafe_b64encode(json_bytes).decode('utf-8')

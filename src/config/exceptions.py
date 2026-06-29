@@ -37,6 +37,9 @@ class UnrecognizedOrderException(GetOrderException):
     pass
 
 # ====== List Orders exceptions ======
+class InvalidOrdersPageSizeException(ListOrdersException):
+    pass
+
 class InvalidOrdersPaginationTokenException(ListOrdersException):
     pass
 

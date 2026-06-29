@@ -1,5 +1,6 @@
 import asyncio
 from datetime import datetime, timezone
+from decimal import Decimal
 from typing import Optional
 
 from src.config import exceptions as EXCEPTIONS
@@ -19,13 +20,14 @@ from src.schemas.models.payment import Payment
 from src.schemas.models.customer import Customer
 from src.schemas.api.orders import ListOrdersOrder
 from src.utils.pagination_utils import (
-    pagination_token_to_timestamptz,
-    timestamptz_to_pagination_token,
+    get_payload_from_pagination_token,
+    get_pagination_token_from_payload,
 )
 
 LOGGER = get_logger(__name__)
 
 MAX_NUM_INVENTORY_CHECKS = 5
+MAX_PAGE_SIZE = 1000
 
 
 class OrdersService:
@@ -58,13 +60,15 @@ class OrdersService:
             if not customer_row:
                 raise EXCEPTIONS.UnrecognizedCustomerException
             customer: Customer = Customer.model_validate(customer_row)
-            delivery_address = customer.delivery_address
+            delivery_address = customer.address
             delivery_coordinates = customer.location
 
         # Try to resolve delivery coordinates
         if not delivery_coordinates:
             try:
                 delivery_coordinates = await self.geocoding_service_client.get_address_coordinates(delivery_address)
+                if delivery_coordinates is None:
+                    raise EXCEPTIONS.UnresolvedDeliveryAddressException
             except Exception as e:
                 raise EXCEPTIONS.UnresolvedDeliveryAddressException
 
@@ -99,13 +103,13 @@ class OrdersService:
             await self.postgisdb.upsert_row(
                 table=Tables.ORDERS,
                 pk_col='order_id',
-                payload={'order_id': order.order_id, 'status': OrderStatus.CANCELLED},
+                payload={'order_id': order.order_id, 'status': OrderStatus.FAILED},
             )
             raise
 
         # Then check and lock inventory
         warehouse_id: str = None
-        order_amount: float = 0.0
+        order_amount: Decimal = Decimal(0.0)
         err = None
         for _ in range(MAX_NUM_INVENTORY_CHECKS):
             try:
@@ -135,10 +139,7 @@ class OrdersService:
             order.warehouse_id = warehouse_id
             order.amount = order_amount
 
-        # Then create and authorize a payment
-        raised_exception = None
-        exception_reason = None
-        payment: Payment = None
+        # Then create a payment row
         try:
             payment_row = await self.postgisdb.upsert_row(
                 table=Tables.PAYMENTS,
@@ -147,13 +148,41 @@ class OrdersService:
                     'customer_id': customer_id,
                     'status': PaymentStatus.PENDING,
                     'amount': order.amount,
-                    'delivery_address': delivery_address,
                     'description': f'Payment for customer {customer_id} for order {order.order_id}'
                 }
             )
-            payment = Payment.model_validate(payment_row)
-            auth_payment_response: AuthorizePaymentResponse = await self.payments_service_client.authorize_payment(card_number)
+        except Exception as e:
+            LOGGER.error(f'Failed to create payment for customer {customer_id} on order {order.order_id}', exc_info=True)
+            try:
+                await self.postgisdb.upsert_row(
+                    table=Tables.ORDERS,
+                    pk_col='order_id',
+                    payload={'order_id': order.order_id, 'status': OrderStatus.FAILED},
+                )
+            except Exception:
+                LOGGER.error(f'Failed to set order status to {OrderStatus.FAILED} on order {order.order_id}')
+            try:
+                await self.postgisdb.restock_order_inventory(order.order_id)
+            except Exception as e:
+                LOGGER.error(f'Failed to restock inventory for order {order.order_id} to warehouse {warehouse_id}')
+            raise e
 
+        payment = Payment.model_validate(payment_row)
+        await self.postgisdb.upsert_row(
+            table=Tables.ORDERS,
+            pk_col='order_id',
+            payload={
+                'order_id': order.order_id,
+                'payment_id': payment.payment_id,
+            }
+        )
+        order.payment_id = payment.payment_id
+
+        # Then authorize a payment
+        raised_exception = None
+        exception_reason = None
+        try:
+            auth_payment_response: AuthorizePaymentResponse = await self.payments_service_client.authorize_payment(card_number)
             payment.external_payment_id = auth_payment_response.external_payment_id
             payment.status = auth_payment_response.payment_status
             payment.description = auth_payment_response.reason
@@ -176,19 +205,21 @@ class OrdersService:
                 },
             )
         except Exception as e:
-            description_strings = [payment.description, exception_reason]
+            description = '; '.join([_ for _ in [payment.description, exception_reason] if _])
+            payload = {
+                'payment_id': payment.payment_id,
+            }
+            if description:
+                payload['description'] = description
             try:
                 payment_status = PaymentStatus.FAILED
-                if payment and payment.status:
+                if payment.status:
                     payment_status = payment.status
+                payload['payment_status'] = payment_status
                 await self.postgisdb.upsert_row(
                     table=Tables.PAYMENTS,
                     pk_col='payment_id',
-                    payload={
-                        'payment_id': payment.payment_id,
-                        'status': payment_status,
-                        'description': '; '.join([_ for _ in description_strings if _]),
-                    },
+                    payload=payload,
                 )
             except Exception:
                 LOGGER.error(f'Failed to set payment status for payment on order {order.order_id}')
@@ -203,25 +234,25 @@ class OrdersService:
             try:
                 await self.postgisdb.restock_order_inventory(order.order_id)
             except Exception as e:
-                LOGGER.error(f'Failed to restock inventory for order {order.id} to warehouse {warehouse_id}')
-                if raised_exception:
-                    raise raised_exception
-                raise e
+                LOGGER.error(f'Failed to restock inventory for order {order.order_id} to warehouse {warehouse_id}')
+            if raised_exception:
+                raise raised_exception
+            raise e
 
-        # Then mark order as completed
+        # Then mark order as confirmed
         await self.postgisdb.upsert_row(
             table=Tables.ORDERS,
             pk_col='order_id',
-            payload={'order_id': order.order_id, 'status': OrderStatus.COMPLETED},
+            payload={'order_id': order.order_id, 'status': OrderStatus.CONFIRMED},
         )
-        order.status = OrderStatus.COMPLETED
+        order.status = OrderStatus.CONFIRMED
 
         # Then settle the payment
         raised_exception = None
         exception_reason = None
         payment_status = None
         try:
-            settle_payment_response: SettlePaymentResponse = self.payments_service_client.settle_payment(payment.external_payment_id)
+            settle_payment_response: SettlePaymentResponse = await self.payments_service_client.settle_payment(payment.external_payment_id)
             payment.status = settle_payment_response.payment_status
             payment.description = settle_payment_response.reason
             payment_status = payment.status
@@ -240,18 +271,20 @@ class OrdersService:
             )
 
         except Exception as e:
-            description_strings = [payment.description, exception_reason]
+            description = '; '.join([_ for _ in [payment.description, exception_reason] if _])
+            payload = {
+                'payment_id': payment.payment_id,
+            }
+            if description:
+                payload['description'] = description
             try:
                 if not payment_status:
                     payment_status = PaymentStatus.FAILED
+                payload['payment_status'] = payment_status
                 await self.postgisdb.upsert_row(
                     table=Tables.PAYMENTS,
                     pk_col='payment_id',
-                    payload={
-                        'payment_id': payment.payment_id,
-                        'status': payment_status,
-                        'description': '; '.join([_ for _ in description_strings if _]),
-                    },
+                    payload=payload,
                 )
             except Exception:
                 LOGGER.error(f'Failed to set payment status for payment on order {order.order_id}')
@@ -267,11 +300,11 @@ class OrdersService:
                 LOGGER.error(f'Failed to set order status to {OrderStatus.CANCELLED} on order {order.order_id}')
             try:
                 await self.postgisdb.restock_order_inventory(order.order_id)
-            except Exception as e:
-                LOGGER.error(f'Failed to restock inventory for order {order.id} to warehouse {warehouse_id}')
-                if raised_exception:
-                    raise raised_exception
-                raise e
+            except Exception:
+                LOGGER.error(f'Failed to restock inventory for order {order.order_id} to warehouse {warehouse_id}')
+            if raised_exception:
+                raise raised_exception
+            raise e
 
         return order
 
@@ -291,7 +324,7 @@ class OrdersService:
 
         order: Order = Order.model_validate(order_row)
 
-        order_items = []
+        order_items = {}
         pagination_limit = 500
         last_product_id = None
         where = {
@@ -309,7 +342,9 @@ class OrdersService:
                 limit=pagination_limit,
                 order_by='product_id ASC',
             )
-            order_items.extend(next_order_items)
+            order_items.update({
+                noi['product_id']: noi['quantity'] for noi in next_order_items
+            })
             if len(next_order_items) < pagination_limit:
                 break
             if order_items:
@@ -324,26 +359,35 @@ class OrdersService:
         self,
         customer_id: str,
         pagination_token: Optional[str] = None,
-        page_size: Optional[int] = 80,
+        page_size: int = 80,
     ) -> tuple[list[ListOrdersOrder], Optional[str]]:
+        if page_size > MAX_PAGE_SIZE:
+            raise EXCEPTIONS.InvalidOrdersPageSizeException
         if not pagination_token:
             up_to_timestamp: datetime = datetime.now(timezone.utc)
+            resolved_order_id = None
         else:
-            data = pagination_token_to_timestamptz(pagination_token)
-            resolved_customer_id: str = data[0]
-            up_to_timestamp: datetime = data[1]
+            data = get_payload_from_pagination_token(pagination_token)
+            resolved_customer_id = data.get('cid', None)
+            resolved_order_id = data.get('oid', None)
             if resolved_customer_id != customer_id:
+                raise EXCEPTIONS.InvalidOrdersPaginationTokenException
+            try:
+                up_to_timestamp = datetime.fromisoformat(data.get('ts', ''))
+            except Exception:
                 raise EXCEPTIONS.InvalidOrdersPaginationTokenException
 
         try:
+            composite_key = '(created_at, order_id)' if resolved_order_id is not None else 'created_at'
+            composite_value = f'({up_to_timestamp}, {resolved_order_id})' if resolved_order_id is not None else up_to_timestamp
             orders_rows = await self.postgisdb.get_rows(
                 table=Tables.ORDERS,
                 where={
                     'customer_id': ('=', customer_id),
-                    'created_at': ('<', up_to_timestamp)
+                    composite_key: ('<', composite_value),
                 },
                 limit=page_size,
-                order_by='created_at DESC',
+                order_by='created_at DESC, order_id DESC',
             )
         except Exception:
             raise EXCEPTIONS.UnrecognizedOrdersCustomerException
@@ -354,7 +398,11 @@ class OrdersService:
 
         if not orders or len(orders) < page_size:
             return orders, None
-        next_pagination_token = timestamptz_to_pagination_token(customer_id, orders[-1].created_at)
+        next_pagination_token = get_pagination_token_from_payload({
+            'cid': customer_id,
+            'oid': orders[-1].order_id,
+            'ts': orders[-1].created_at.isoformat()
+        })
         return orders, next_pagination_token
 
 
@@ -386,51 +434,54 @@ class OrdersService:
             raise EXCEPTIONS.OrderCancellationPaymentNotResolvableException
 
         original_payment_status = payment.status if payment is not None else None
+        final_payment_status = None
         if payment is not None and payment.status in (PaymentStatus.PENDING, PaymentStatus.AUTHORIZED):
-            payment.status = None
             # Try to cancel payment
             cancel_payment_response: CancelPaymentResponse = await self.payments_service_client.cancel_payment(
                 payment.external_payment_id
             )
             if cancel_payment_response.payment_status != PaymentStatus.CANCELLED:
-                payment_description_strings = [payment.description, cancel_payment_response.reason]
+                description = '; '.join([_ for _ in [payment.description, cancel_payment_response.reason] if _])
+                payload = {
+                    'payment_id': payment.payment_id,
+                    'status': payment.status,
+                }
+                if description:
+                    payload['description'] = description
                 await self.postgisdb.upsert_row(
                     table=Tables.PAYMENTS,
                     pk_col='payment_id',
-                    payload={
-                        'payment_id': payment.payment_id,
-                        'status': payment.status,
-                        'description': '; '.join([_ for _ in payment_description_strings if _])
-                    },
+                    payload=payload,
                 )
                 raise EXCEPTIONS.OrderCancellationPaymentNotCancellableException
 
-            payment.status = cancel_payment_response.payment_status
+            final_payment_status = cancel_payment_response.payment_status
         elif payment is not None and payment.status == PaymentStatus.SETTLED:
-            payment.status = None
             # Try to refund payment
             refund_payment_response: RefundPaymentResponse = await self.payments_service_client.refund_payment(
                 payment.external_payment_id
             )
             if refund_payment_response.payment_status != PaymentStatus.REFUNDED:
-                payment_description_strings = [payment.description, refund_payment_response.reason]
+                description = '; '.join([_ for _ in [payment.description, refund_payment_response.reason] if _])
+                payload = {
+                    'payment_id': payment.payment_id,
+                    'status': payment.status,
+                }
+                if description:
+                    payload['description'] = description
                 await self.postgisdb.upsert_row(
                     table=Tables.PAYMENTS,
                     pk_col='payment_id',
-                    payload={
-                        'payment_id': payment.payment_id,
-                        'status': payment.status,
-                        'description': '; '.join([_ for _ in payment_description_strings if _])
-                    },
+                    payload=payload,
                 )
                 raise EXCEPTIONS.OrderCancellationPaymentNotRefundableException
-            payment.status = refund_payment_response.payment_status
+            final_payment_status = refund_payment_response.payment_status
 
-        if payment is not None and original_payment_status != payment.status:
+        if payment is not None and final_payment_status is not None and original_payment_status != final_payment_status:
             await self.postgisdb.upsert_row(
                 table=Tables.PAYMENTS,
                 pk_col='payment_id',
-                payload={'payment_id': payment.payment_id, 'status': payment.status},
+                payload={'payment_id': payment.payment_id, 'status': final_payment_status},
             )
 
         order.status = OrderStatus.CANCELLED

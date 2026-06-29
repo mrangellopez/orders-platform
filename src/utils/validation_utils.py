@@ -8,12 +8,15 @@ def validate_coordinates(coordinates: tuple[float, float]) -> tuple[float, float
         raise ValueError(f"Invalid latitude {lat}; must be between -90 and 90")
     return coordinates
 
-def validate_order_items(order_items: Optional[dict[str, int] ]) -> Optional[dict[str, int]]:
+def validate_order_items(order_items: Optional[dict[str, int]]) -> Optional[dict[str, int]]:
     if order_items is None:
         return order_items
 
+    if not order_items:
+        raise ValueError(f'Order items must contain at least one item/product')
+
     for product_id, quantity in order_items.items():
-        if quantity is None or not isinstance(quantity, int) or quantity <= 0:
+        if quantity is None or not isinstance(quantity, int) or isinstance(quantity, bool) or quantity <= 0:
             raise ValueError(f'Order items quantity must be a positive integer')
 
     return order_items

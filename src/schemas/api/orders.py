@@ -1,10 +1,11 @@
 from datetime import datetime
+from decimal import Decimal
 from pydantic import BaseModel, Field, field_validator
 from typing import Optional
 
 from src.config.constants import OrderStatus
 from src.schemas.models.order import Order
-from src.utils.validation_utils import validate_order_items, validate_card_number
+import src.utils.validation_utils as ValidationUtils
 
 class CreateOrderRequest(BaseModel):
     customer_id: str = Field(..., description="The ID of the customer placing the order")
@@ -14,20 +15,20 @@ class CreateOrderRequest(BaseModel):
 
     @field_validator("order_items")
     @classmethod
-    def validate_coordinates(cls, v: tuple[float, float]) -> tuple[float, float]:
-        return validate_order_items(v)
+    def validate_order_items(cls, v: dict[str, int]) -> dict[str, int]:
+        return ValidationUtils.validate_order_items(v)
 
     @field_validator("card_number")
     @classmethod
-    def validate_coordinates(cls, v: tuple[float, float]) -> tuple[float, float]:
-        return validate_card_number(v)
+    def validate_card_number(cls, v: str) -> str:
+        return ValidationUtils.validate_card_number(v)
 
 
 class ListOrdersOrder(BaseModel):
     order_id: str = Field(..., description="order ID")
-    amount: Optional[float] = Field(..., description="order amount")
+    amount: Optional[Decimal] = Field(..., description="order amount")
     delivery_address: str = Field(..., description="delivery address")
-    warehouse_id: str = Field(..., description="warehouse ID")
+    warehouse_id: Optional[str] = Field(..., description="warehouse ID")
     status: Optional[OrderStatus] = Field(..., description="order status")
     payment_id: Optional[str] = Field(..., description="payment information")
     created_at: datetime = Field(..., description="When the order was created (not necessarily fulfilled).")

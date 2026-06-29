@@ -7,7 +7,7 @@ class Warehouse(BaseModel):
     location: tuple[float, float] = Field(
         ...,
         description="Warehouse address coordinates as [longitude, latitude]",
-        example=[-112.1129, 36.0544]
+        examples=[[-112.1129, 36.0544]]
     )
 
     @field_validator("location")

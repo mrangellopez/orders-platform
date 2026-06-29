@@ -1,7 +1,7 @@
 from src.config.config import get_logger
 from src.connection_management.http_client import AsyncHTTPClientManager
 
-from typing import Tuple
+from typing import Optional, Tuple
 
 
 LOGGER = get_logger(__name__)
@@ -16,7 +16,7 @@ class GeocodingServiceClient:
     async def open(self):
         await self.client_manager.open()
 
-    async def get_address_coordinates(self, address) -> Tuple[float, float]:
+    async def get_address_coordinates(self, address) -> Optional[Tuple[float, float]]:
         try:
             client = await self.client_manager.get_client()
             r = await client.get("/search", params={
@@ -25,8 +25,11 @@ class GeocodingServiceClient:
             })
             r.raise_for_status()
             contents = r.json()
-            lat = float(contents['lat'])
-            long = float(contents['lng'])
+            if not contents or len(contents) == 0:
+                return None
+            location = contents[0]
+            lat = float(location[0]['lat'])
+            long = float(location['lng'])
             return (long, lat)
         except Exception:
             LOGGER.error(f'Failed to get geocode for {address}', exc_info=True)

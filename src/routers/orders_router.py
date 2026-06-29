@@ -106,7 +106,7 @@ async def list_orders(
     customer_id: str,
     request: Request,
     pagination_token: Optional[str] = None,
-    page_size: Optional[int] = 80,
+    page_size: int = 80,
 ) -> ListOrdersResponse:
     raised_exception = None
     try:
@@ -120,8 +120,14 @@ async def list_orders(
             raise raised_exception
 
         return ListOrdersResponse(
+            customer_id=customer_id,
             orders=orders,
             pagination_token=next_pagination_token
+        )
+    except EXCEPTIONS.InvalidOrdersPageSizeException:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail=f"Invalid Page size param: {page_size}"
         )
     except EXCEPTIONS.InvalidOrdersPaginationTokenException:
         raise HTTPException(

@@ -7,7 +7,7 @@ class AsyncHTTPClientManager:
             base_url: str,
             timeout_s: float = 120.0
     ):
-        if not base_url.startswith('http://', 'https://'):
+        if not base_url.startswith(('http://', 'https://')):
             base_url = f'http://{base_url}'
         self.base_url = base_url.rstrip("/")
         self.timeout_s = timeout_s

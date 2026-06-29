@@ -1,5 +1,6 @@
 from __future__ import annotations
 import asyncio
+from decimal import Decimal
 from enum import StrEnum
 import os
 from psycopg import sql
@@ -119,6 +120,14 @@ class PostgisDB:
         # If the row does not exist, the upsert should succeed only if the row was successfully created,
         # e.g. all CHECK operations and type validates and REFERENCES succeeded with no issue.
         # Otherwise raise an Error
+        """
+        Implementation note:
+        geography(Point,4326) round-trips. psycopg3 returns geography as EWKB hex by default,
+        which won't coerce into tuple[float, float]. On read you need ST_X(location::geometry), ST_Y(location::geometry)
+        (or ST_AsGeoJSON); on write you need ST_SetSRID(ST_MakePoint(lon, lat), 4326). Your generic payload-driven
+        upsert_row can't treat location like an ordinary column — it needs a special case, otherwise you'll try to bind
+        a Python tuple into a geography param.
+        """
         return None
 
     async def upsert_rows_atomic(
@@ -128,12 +137,20 @@ class PostgisDB:
         # TODO: Implement
         # All or nothing atomic operation. If any one upsert fails, the transaction is aborded/reverted/rolled back.
         # In such case, an error is raised.
+        """
+        Implementation note:
+        geography(Point,4326) round-trips. psycopg3 returns geography as EWKB hex by default,
+        which won't coerce into tuple[float, float]. On read you need ST_X(location::geometry), ST_Y(location::geometry)
+        (or ST_AsGeoJSON); on write you need ST_SetSRID(ST_MakePoint(lon, lat), 4326). Your generic payload-driven
+        upsert_row can't treat location like an ordinary column — it needs a special case, otherwise you'll try to bind
+        a Python tuple into a geography param.
+        """
         return None
 
     async def reserve_order_inventory(
         self,
         order_id: str,
-    ) -> tuple[Optional[str], Optional[float]]:
+    ) -> tuple[Optional[str], Optional[Decimal]]:
         # TODO: Implement; return warehouse ID and order amount $$$
         # Returns None, None if inventory could not be secured. raises error for unrecognized Order ID.
         return None, None
