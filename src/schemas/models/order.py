@@ -18,7 +18,7 @@ class Order(BaseModel):
     )
     warehouse_id: Optional[str] = Field(..., description="warehouse ID")
     status: Optional[OrderStatus] = Field(..., description="order status")
-    order_items: Optional[dict[str, int]] = Field(..., description="Order Items", default=None)
+    order_items: Optional[dict[str, int]] = Field(default=None, description="Order Items")
     payment_id: Optional[str] = Field(..., description="payment information")
     created_at: datetime = Field(..., description="When the order was created (not necessarily fulfilled).")
 

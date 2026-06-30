@@ -1,5 +1,4 @@
 -- recreate table each time we bootstrap
--- TODO: Remove this before submitting, otherwise we do not persist DB state
 DROP SCHEMA public CASCADE; CREATE SCHEMA public;
 CREATE EXTENSION IF NOT EXISTS postgis;
 
@@ -49,15 +48,21 @@ create TABLE IF NOT EXISTS order_items (
 
 CREATE TABLE IF NOT EXISTS inventory (
     warehouse_id uuid NOT NULL REFERENCES warehouses(warehouse_id),
-    product_id TEXT NOT NULL ,
+    product_id TEXT NOT NULL,
+    product_description TEXT,
     quantity INTEGER NOT NULL CHECK(quantity >= 0),
     individual_price NUMERIC(12, 2) NOT NULL CHECK(individual_price >= 0),
     PRIMARY KEY(warehouse_id, product_id)
 );
 
--- Create index on orders table by customer ID to efficiently query for a customer's orders
-CREATE INDEX IF NOT EXISTS idx_orders_customer_id
-    ON orders (customer_id);
+-- reserve_order_inventory joins order_items.product_id = inventory.product_id.
+-- inventory PK is (warehouse_id, product_id), so product_id-only lookups can't use it.
+CREATE INDEX IF NOT EXISTS idx_inventory_product_id ON inventory (product_id);
+
+-- list_orders filters by customer_id and keyset/orders on (created_at, order_id) DESC.
+-- This serves the WHERE + ORDER BY + keyset in one index;.
+CREATE INDEX IF NOT EXISTS idx_orders_customer_created
+    ON orders (customer_id, created_at DESC, order_id DESC);
 
 -- Create index on warehouse locations to sort warehouses by distance to delivery address.
 CREATE INDEX IF NOT EXISTS idx_warehouses_location

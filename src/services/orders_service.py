@@ -49,17 +49,19 @@ class OrdersService:
         card_number: str,
     ) -> Optional[Order]:
 
+        # Validate customer
+        customer_row = await self.postgisdb.get_row(
+            table=Tables.CUSTOMERS,
+            pk_col='customer_id',
+            pk=customer_id,
+        )
+        if not customer_row:
+            raise EXCEPTIONS.UnrecognizedCustomerException
+        customer: Customer = Customer.model_validate(customer_row)
+
         # Validate customer and address
         delivery_coordinates = None
         if not delivery_address:
-            customer_row = await self.postgisdb.get_row(
-                table=Tables.CUSTOMERS,
-                pk_col='customer_id',
-                pk=customer_id,
-            )
-            if not customer_row:
-                raise EXCEPTIONS.UnrecognizedCustomerException
-            customer: Customer = Customer.model_validate(customer_row)
             delivery_address = customer.address
             delivery_coordinates = customer.location
 
@@ -116,9 +118,9 @@ class OrdersService:
                 warehouse_id, order_amount = await self.postgisdb.reserve_order_inventory(order.order_id)
                 if warehouse_id:
                     break
-                await asyncio.sleep(3)  # wait 3 seconds per inventory check
             except Exception as e:
                 err = e
+            await asyncio.sleep(3)  # wait 3 seconds per inventory check
 
         if not warehouse_id:
             await self.postgisdb.upsert_row(
@@ -128,16 +130,11 @@ class OrdersService:
             )
             order.status = OrderStatus.FAILED
             if err:
-                raise EXCEPTIONS.UnrecognizedOrderException
+                raise EXCEPTIONS.FailedInventoryCheckException
             raise EXCEPTIONS.InsufficientInventoryException
-        else:
-            await self.postgisdb.upsert_row(
-                table=Tables.ORDERS,
-                pk_col='order_id',
-                payload={'order_id': order.order_id, 'warehouse_id': warehouse_id, 'amount': order_amount},
-            )
-            order.warehouse_id = warehouse_id
-            order.amount = order_amount
+
+        order.warehouse_id = warehouse_id
+        order.amount = order_amount
 
         # Then create a payment row
         try:
@@ -154,15 +151,7 @@ class OrdersService:
         except Exception as e:
             LOGGER.error(f'Failed to create payment for customer {customer_id} on order {order.order_id}', exc_info=True)
             try:
-                await self.postgisdb.upsert_row(
-                    table=Tables.ORDERS,
-                    pk_col='order_id',
-                    payload={'order_id': order.order_id, 'status': OrderStatus.FAILED},
-                )
-            except Exception:
-                LOGGER.error(f'Failed to set order status to {OrderStatus.FAILED} on order {order.order_id}')
-            try:
-                await self.postgisdb.restock_order_inventory(order.order_id)
+                await self.postgisdb.restock_order_inventory(order.order_id, OrderStatus.FAILED)
             except Exception as e:
                 LOGGER.error(f'Failed to restock inventory for order {order.order_id} to warehouse {warehouse_id}')
             raise e
@@ -215,7 +204,7 @@ class OrdersService:
                 payment_status = PaymentStatus.FAILED
                 if payment.status:
                     payment_status = payment.status
-                payload['payment_status'] = payment_status
+                payload['status'] = payment_status
                 await self.postgisdb.upsert_row(
                     table=Tables.PAYMENTS,
                     pk_col='payment_id',
@@ -224,15 +213,7 @@ class OrdersService:
             except Exception:
                 LOGGER.error(f'Failed to set payment status for payment on order {order.order_id}')
             try:
-                await self.postgisdb.upsert_row(
-                    table=Tables.ORDERS,
-                    pk_col='order_id',
-                    payload={'order_id': order.order_id, 'status': OrderStatus.FAILED},
-                )
-            except Exception:
-                LOGGER.error(f'Failed to set order status to {OrderStatus.FAILED} on order {order.order_id}')
-            try:
-                await self.postgisdb.restock_order_inventory(order.order_id)
+                await self.postgisdb.restock_order_inventory(order.order_id, OrderStatus.FAILED)
             except Exception as e:
                 LOGGER.error(f'Failed to restock inventory for order {order.order_id} to warehouse {warehouse_id}')
             if raised_exception:
@@ -280,7 +261,7 @@ class OrdersService:
             try:
                 if not payment_status:
                     payment_status = PaymentStatus.FAILED
-                payload['payment_status'] = payment_status
+                payload['status'] = payment_status
                 await self.postgisdb.upsert_row(
                     table=Tables.PAYMENTS,
                     pk_col='payment_id',
@@ -289,17 +270,7 @@ class OrdersService:
             except Exception:
                 LOGGER.error(f'Failed to set payment status for payment on order {order.order_id}')
             try:
-                # cancel order
-                order.status = OrderStatus.CANCELLED
-                await self.postgisdb.upsert_row(
-                    table=Tables.ORDERS,
-                    pk_col='order_id',
-                    payload={'order_id': order.order_id, 'status': OrderStatus.CANCELLED},
-                )
-            except Exception:
-                LOGGER.error(f'Failed to set order status to {OrderStatus.CANCELLED} on order {order.order_id}')
-            try:
-                await self.postgisdb.restock_order_inventory(order.order_id)
+                await self.postgisdb.restock_order_inventory(order.order_id, OrderStatus.CANCELLED)
             except Exception:
                 LOGGER.error(f'Failed to restock inventory for order {order.order_id} to warehouse {warehouse_id}')
             if raised_exception:
@@ -331,16 +302,20 @@ class OrdersService:
             'order_id': ('=', order_id),
         }
         while True:
+            composite_key_cols = None
+            composite_key_vals = None
             if last_product_id:
-                where['product_id'] = ('>', last_product_id)
-            else:
-                where.pop('product_id', None)
+                composite_key_cols = ['product_id']
+                composite_key_vals = [last_product_id]
 
-            next_order_items = await self.postgisdb.get_rows(
+            next_order_items = await self.postgisdb.get_rows_composite(
                 table=Tables.ORDER_ITEMS,
                 where=where,
                 limit=pagination_limit,
-                order_by='product_id ASC',
+                composite_key_cols=composite_key_cols,
+                composite_key_vals=composite_key_vals,
+                composite_key_operator='>' if composite_key_cols and composite_key_vals else None,
+                order_by=['product_id ASC'],
             )
             order_items.update({
                 noi['product_id']: noi['quantity'] for noi in next_order_items
@@ -348,7 +323,7 @@ class OrdersService:
             if len(next_order_items) < pagination_limit:
                 break
             if order_items:
-                product_ids = [oi['product_id'] for oi in order_items]
+                product_ids = list(order_items.keys())
                 last_product_id = sorted(product_ids)[-1]
 
         order.order_items = order_items
@@ -363,9 +338,9 @@ class OrdersService:
     ) -> tuple[list[ListOrdersOrder], Optional[str]]:
         if page_size > MAX_PAGE_SIZE:
             raise EXCEPTIONS.InvalidOrdersPageSizeException
+        resolved_order_id = None
         if not pagination_token:
             up_to_timestamp: datetime = datetime.now(timezone.utc)
-            resolved_order_id = None
         else:
             data = get_payload_from_pagination_token(pagination_token)
             resolved_customer_id = data.get('cid', None)
@@ -378,16 +353,24 @@ class OrdersService:
                 raise EXCEPTIONS.InvalidOrdersPaginationTokenException
 
         try:
-            composite_key = '(created_at, order_id)' if resolved_order_id is not None else 'created_at'
-            composite_value = f'({up_to_timestamp}, {resolved_order_id})' if resolved_order_id is not None else up_to_timestamp
-            orders_rows = await self.postgisdb.get_rows(
+            composite_key_cols = ['created_at']
+            composite_key_vals = [up_to_timestamp]
+            order_bys = ['created_at DESC']
+            if resolved_order_id:
+                composite_key_cols.append('order_id')
+                composite_key_vals.append(resolved_order_id)
+                order_bys.append('order_id DESC')
+
+            orders_rows = await self.postgisdb.get_rows_composite(
                 table=Tables.ORDERS,
                 where={
                     'customer_id': ('=', customer_id),
-                    composite_key: ('<', composite_value),
                 },
+                composite_key_cols=composite_key_cols,
+                composite_key_vals=composite_key_vals,
+                composite_key_operator='<',
+                order_by=order_bys,
                 limit=page_size,
-                order_by='created_at DESC, order_id DESC',
             )
         except Exception:
             raise EXCEPTIONS.UnrecognizedOrdersCustomerException
@@ -415,6 +398,7 @@ class OrdersService:
         except EXCEPTIONS.UnrecognizedOrderException:
             raise EXCEPTIONS.UnrecognizedOrderCancellationException
 
+        # include Cancelled so this API can redrive any payment cancellations/refunds in case of errors.
         if order.status not in (OrderStatus.PENDING, OrderStatus.CONFIRMED, OrderStatus.CANCELLED):
             raise EXCEPTIONS.OrderNotCancellableException
 
@@ -484,11 +468,13 @@ class OrdersService:
                 payload={'payment_id': payment.payment_id, 'status': final_payment_status},
             )
 
-        order.status = OrderStatus.CANCELLED
-        await self.postgisdb.upsert_row(
-            table=Tables.ORDERS,
-            pk_col='order_id',
-            payload={'order_id': order.order_id, 'status': order.status},
-        )
+        # Don't rewrite the order status if it's already been cancelled.
+        if order.status != OrderStatus.CANCELLED:
+            order.status = OrderStatus.CANCELLED
+            await self.postgisdb.upsert_row(
+                table=Tables.ORDERS,
+                pk_col='order_id',
+                payload={'order_id': order.order_id, 'status': order.status},
+            )
 
         return order

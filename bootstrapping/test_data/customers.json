@@ -1,0 +1,92 @@
+[
+  {
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "name": "Avery Quinn",
+    "address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "location": [
+      -111.8315,
+      33.4152
+    ]
+  },
+  {
+    "customer_id": "a8eeb16b-ef9f-5353-a2cc-bb1bbbaf0052",
+    "name": "Marisol Vega",
+    "address": "1180 Bunker Hill Ave, Los Angeles, CA 90017",
+    "location": [
+      -118.2615,
+      34.0549
+    ]
+  },
+  {
+    "customer_id": "5b3dd12a-9746-509a-8fdb-fe401fb584da",
+    "name": "Devon Park",
+    "address": "55 Greenwich St, Apt 12B, New York, NY 10006",
+    "location": [
+      -74.0143,
+      40.7081
+    ]
+  },
+  {
+    "customer_id": "6ecb93d6-e97c-51c2-b89e-fe938a905a91",
+    "name": "Priya Nadarajah",
+    "address": "3309 N Lakewood Ave, Chicago, IL 60657",
+    "location": [
+      -87.6571,
+      41.9412
+    ]
+  },
+  {
+    "customer_id": "f757aaf7-6b7f-5620-803f-887edab4d289",
+    "name": "Theo Brandt",
+    "address": "418 Fremont Pl, Seattle, WA 98109",
+    "location": [
+      -122.35,
+      47.626
+    ]
+  },
+  {
+    "customer_id": "4bf28785-4484-55e4-9834-ef538dc0ae8b",
+    "name": "Lucia Romero",
+    "address": "9021 Coral Way, Miami, FL 33165",
+    "location": [
+      -80.365,
+      25.748
+    ]
+  },
+  {
+    "customer_id": "582453f0-8b1f-5bf6-b205-9907b5eb0c20",
+    "name": "Owen Caldwell",
+    "address": "2244 Larimer St, Denver, CO 80205",
+    "location": [
+      -104.9836,
+      39.757
+    ]
+  },
+  {
+    "customer_id": "14b7112a-5298-5589-9daf-f2d3a01a651c",
+    "name": "Naomi Fields",
+    "address": "771 Edgewood Ave SE, Atlanta, GA 30307",
+    "location": [
+      -84.347,
+      33.753
+    ]
+  },
+  {
+    "customer_id": "4b4e0d4d-5217-5b26-b3b7-2aa47d730930",
+    "name": "Hassan Ali",
+    "address": "1330 Westheimer Rd, Houston, TX 77006",
+    "location": [
+      -95.392,
+      29.743
+    ]
+  },
+  {
+    "customer_id": "e62810d5-1729-5cd3-8bfc-9b604dd2c3d4",
+    "name": "Bianca Mori",
+    "address": "260 Queen St W, Toronto, ON M5V 2A9",
+    "location": [
+      -79.3884,
+      43.6489
+    ]
+  }
+]

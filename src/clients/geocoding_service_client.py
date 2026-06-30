@@ -19,6 +19,7 @@ class GeocodingServiceClient:
     async def get_address_coordinates(self, address) -> Optional[Tuple[float, float]]:
         try:
             client = await self.client_manager.get_client()
+            LOGGER.info((await self.client_manager.get_client()).headers)
             r = await client.get("/search", params={
                 'format': 'jsonv2',
                 'q': address
@@ -28,9 +29,9 @@ class GeocodingServiceClient:
             if not contents or len(contents) == 0:
                 return None
             location = contents[0]
-            lat = float(location[0]['lat'])
-            long = float(location['lng'])
-            return (long, lat)
+            lat = float(location['lat'])
+            lon = float(location['lon'])
+            return (lon, lat)
         except Exception:
             LOGGER.error(f'Failed to get geocode for {address}', exc_info=True)
             raise

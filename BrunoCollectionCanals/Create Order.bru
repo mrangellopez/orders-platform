@@ -11,15 +11,52 @@ post {
 }
 
 body:json {
+  
+  // Marisol Vega, customer Address is in Los Angeles
+  // {
+  //   "customer_id": "a8eeb16b-ef9f-5353-a2cc-bb1bbbaf0052",
+  //   "delivery_address": "",
+  //   "card_number": "1234567890123456",
+  //   "order_items": {
+  //     // cutting board carried by multiple warehouses
+  //     "SKU-000002": 1
+  //   }
+  // }
+  
+  // {
+  //   "customer_id": "a8eeb16b-ef9f-5353-a2cc-bb1bbbaf0052",
+  //   "delivery_address": "",
+  //   "card_number": "1234567890123456",
+  //   "order_items": {
+  //     // cutting board carried by multiple warehouses
+  //     "SKU-000002": 1
+  //     // coal carried by warehouses in West Virginia
+  //     ,"COAL-APPALACHIAN-LUMP": 3
+  //   }
+  // }
+  
+  // {
+  //   "customer_id": "a8eeb16b-ef9f-5353-a2cc-bb1bbbaf0052",
+  //   "delivery_address": "",
+  //   "card_number": "1234567890123456",
+  //   "order_items": {
+  //     // coal carried by warehouses in West Virginia
+  //     "COAL-APPALACHIAN-LUMP": 3
+  //   }
+  // }
+  
+  
   {
-    "customer_id": "123",
-    "delivery_address": "3371 Graywood Ct, Riverside, CA. 92503",
-    "card_number": "456",
+    "customer_id": "a8eeb16b-ef9f-5353-a2cc-bb1bbbaf0052",
+    "delivery_address": "525 9th Ave, New York, NY 10018",
+    "card_number": "1234567890123456",
     "order_items": {
-      "abc": 1,
-      "def": 2
+      // cutting board carried by multiple warehouses
+      "SKU-000002": 20,
+      "SKU-000001": 10
     }
   }
+  
 }
 
 docs {

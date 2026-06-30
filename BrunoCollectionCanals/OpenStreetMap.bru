@@ -5,9 +5,21 @@ meta {
 }
 
 get {
-  url: https://nominatim.openstreetmap.org
-  body: none
+  url: https://nominatim.openstreetmap.org/search?format=jsonv2&q="525 9th Ave, New York, NY 10018"
+  body: json
   auth: none
+}
+
+params:query {
+  format: jsonv2
+  q: "525 9th Ave, New York, NY 10018"
+}
+
+body:json {
+  {
+    //https://nominatim.openstreetmap.org/search?format=jsonv2&q=525+9th+Ave%2C+New+York%2C+NY+10018
+    //https://nominatim.openstreetmap.org/search?format=jsonv2&q=%22525+9th+Ave%2C+New+York%2C+NY+10018%22
+  }
 }
 
 docs {

@@ -61,7 +61,12 @@ async def create_order(
         )
     except EXCEPTIONS.InsufficientInventoryException:
         raise HTTPException(
-            status_code=status.HTTP_404_NOT_FOUND,
+            status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
+            detail=f'Insufficient inventory to fulfill order'
+        )
+    except EXCEPTIONS.FailedInventoryCheckException:
+        raise HTTPException(
+            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
             detail=f'Insufficient inventory to fulfill order'
         )
     except Exception:

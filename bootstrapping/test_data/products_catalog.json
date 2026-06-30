@@ -1,0 +1,6041 @@
+[
+  {
+    "product_id": "SKU-000001",
+    "name": "Precision Utility Knife",
+    "category": "Tools",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000002",
+    "name": "Glass Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000003",
+    "name": "Vitamin-C Shampoo",
+    "category": "Beauty",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000004",
+    "name": "Wooden Tile Set",
+    "category": "Toys",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000005",
+    "name": "Nonstick Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000006",
+    "name": "Cotton Hoodie",
+    "category": "Apparel",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000007",
+    "name": "Merino Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000008",
+    "name": "Nonstick Mixing Bowl",
+    "category": "Home & Kitchen",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000009",
+    "name": "Cold-Pressed Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000010",
+    "name": "Magnetic Hammer",
+    "category": "Tools",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000011",
+    "name": "Nonstick Chef Knife",
+    "category": "Home & Kitchen",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000012",
+    "name": "Raw Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000013",
+    "name": "STEM Building Blocks",
+    "category": "Toys",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000014",
+    "name": "Precision Hammer",
+    "category": "Tools",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000015",
+    "name": "Stainless Chef Knife",
+    "category": "Home & Kitchen",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000016",
+    "name": "Sea-Salt Pasta (case)",
+    "category": "Grocery",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000017",
+    "name": "Olympic Band Set",
+    "category": "Sports",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000018",
+    "name": "Pro Band Set",
+    "category": "Sports",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000019",
+    "name": "STEM Board Game",
+    "category": "Toys",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000020",
+    "name": "Precision Tape Measure",
+    "category": "Tools",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000021",
+    "name": "Adjustable Kettlebell",
+    "category": "Sports",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000022",
+    "name": "Mechanical Binder Set",
+    "category": "Office",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000023",
+    "name": "Letter-Size Desk Organizer",
+    "category": "Office",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000024",
+    "name": "Resistance Yoga Mat",
+    "category": "Sports",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000025",
+    "name": "SPF-30 Shampoo",
+    "category": "Beauty",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000026",
+    "name": "Large Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000027",
+    "name": "Orthopedic Food Bowl Set",
+    "category": "Pet",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000028",
+    "name": "Magnetic Drill",
+    "category": "Tools",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000029",
+    "name": "Wooden Board Game",
+    "category": "Toys",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000030",
+    "name": "Gaming Hub",
+    "category": "Electronics",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000031",
+    "name": "16oz Utility Knife",
+    "category": "Tools",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000032",
+    "name": "Heavy-Duty Wrench Set",
+    "category": "Tools",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000033",
+    "name": "A5 Pen (12-pack)",
+    "category": "Office",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000034",
+    "name": "Extra-Virgin Almond Butter",
+    "category": "Grocery",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000035",
+    "name": "Gaming Earbuds",
+    "category": "Electronics",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000036",
+    "name": "Whole-Bean Almond Butter",
+    "category": "Grocery",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000037",
+    "name": "Merino Henley",
+    "category": "Apparel",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000038",
+    "name": "Raw Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000039",
+    "name": "Whole-Bean Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000040",
+    "name": "Ratcheting Level",
+    "category": "Tools",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000041",
+    "name": "Classic Tile Set",
+    "category": "Toys",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000042",
+    "name": "Olympic Jump Rope",
+    "category": "Sports",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000043",
+    "name": "Heavyweight Joggers",
+    "category": "Apparel",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000044",
+    "name": "Wireless Stapler",
+    "category": "Office",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000045",
+    "name": "USB-C Webcam",
+    "category": "Electronics",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000046",
+    "name": "Extra-Virgin Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000047",
+    "name": "Grain-Free Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000048",
+    "name": "Merino Joggers",
+    "category": "Apparel",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000049",
+    "name": "Organic Henley",
+    "category": "Apparel",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000050",
+    "name": "Wooden Building Blocks",
+    "category": "Toys",
+    "kind": "core"
+  },
+  {
+    "product_id": "SKU-000051",
+    "name": "Portable HDMI Cable",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000052",
+    "name": "Stainless Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000053",
+    "name": "Gaming Speaker",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000054",
+    "name": "Ceramic Utensil Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000055",
+    "name": "Bamboo Mixing Bowl",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000056",
+    "name": "Neoprene Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000057",
+    "name": "Recycled Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000058",
+    "name": "Plush Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000059",
+    "name": "Heavyweight Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000060",
+    "name": "4K Mouse",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000061",
+    "name": "Olympic Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000062",
+    "name": "Fleece Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000063",
+    "name": "Cotton Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000064",
+    "name": "Sea-Salt Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000065",
+    "name": "Portable Hub",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000066",
+    "name": "Ratcheting Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000067",
+    "name": "Gaming Webcam",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000068",
+    "name": "Classic Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000069",
+    "name": "Nonstick Coffee Mug Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000070",
+    "name": "Raw Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000071",
+    "name": "Stainless Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000072",
+    "name": "Vitamin-C Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000073",
+    "name": "Plush Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000074",
+    "name": "Heavy-Duty Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000075",
+    "name": "Wireless Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000076",
+    "name": "Portable Speaker",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000077",
+    "name": "Wireless Webcam",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000078",
+    "name": "Refillable Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000079",
+    "name": "Cotton Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000080",
+    "name": "Grain-Free Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000081",
+    "name": "Jumbo Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000082",
+    "name": "Gentle Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000083",
+    "name": "Ceramic Coffee Mug Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000084",
+    "name": "Magnetic Utility Knife",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000085",
+    "name": "Cotton Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000086",
+    "name": "Wireless Speaker",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000087",
+    "name": "Vitamin-C Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000088",
+    "name": "Vitamin-C Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000089",
+    "name": "Recycled Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000090",
+    "name": "Portable Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000091",
+    "name": "Organic Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000092",
+    "name": "Olympic Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000093",
+    "name": "Refillable Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000094",
+    "name": "Adjustable Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000095",
+    "name": "Resistance Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000096",
+    "name": "STEM Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000097",
+    "name": "STEM Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000098",
+    "name": "Portable Mouse",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000099",
+    "name": "Grain-Free Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000100",
+    "name": "Grain-Free Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000101",
+    "name": "Classic Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000102",
+    "name": "Wooden Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000103",
+    "name": "Sea-Salt Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000104",
+    "name": "Wooden Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000105",
+    "name": "Jumbo Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000106",
+    "name": "Adjustable Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000107",
+    "name": "Merino Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000108",
+    "name": "Gaming Power Bank",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000109",
+    "name": "Fleece Joggers",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000110",
+    "name": "SPF-30 Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000111",
+    "name": "Organic Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000112",
+    "name": "Resistance Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000113",
+    "name": "Neoprene Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000114",
+    "name": "Foldable Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000115",
+    "name": "Cotton Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000116",
+    "name": "Fragrance-Free Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000117",
+    "name": "Fragrance-Free Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000118",
+    "name": "Hydrating Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000119",
+    "name": "Heavyweight Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000120",
+    "name": "Mechanical Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000121",
+    "name": "Wooden Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000122",
+    "name": "A5 Desk Organizer",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000123",
+    "name": "Ceramic Skillet",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000124",
+    "name": "Cold-Pressed Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000125",
+    "name": "Grain-Free Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000126",
+    "name": "A5 Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000127",
+    "name": "Plush Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000128",
+    "name": "Recycled Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000129",
+    "name": "Merino Hoodie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000130",
+    "name": "Glass Skillet",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000131",
+    "name": "Wireless Desk Organizer",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000132",
+    "name": "Foldable Dumbbell Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000133",
+    "name": "Resistance Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000134",
+    "name": "Wireless Power Bank",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000135",
+    "name": "Gentle Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000136",
+    "name": "Whole-Bean Pasta (case)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000137",
+    "name": "Sea-Salt Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000138",
+    "name": "Stainless Utensil Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000139",
+    "name": "Bluetooth HDMI Cable",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000140",
+    "name": "Adjustable Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000141",
+    "name": "Ceramic Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000142",
+    "name": "Vitamin-C Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000143",
+    "name": "USB-C Charger",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000144",
+    "name": "Heavyweight Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000145",
+    "name": "Durable Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000146",
+    "name": "Nonstick Skillet",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000147",
+    "name": "Gentle Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000148",
+    "name": "Plush Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000149",
+    "name": "Fleece Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000150",
+    "name": "Large Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000151",
+    "name": "Magnetic Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000152",
+    "name": "Cotton Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000153",
+    "name": "Wireless Hub",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000154",
+    "name": "Performance Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000155",
+    "name": "Durable Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000156",
+    "name": "Neoprene Jump Rope",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000157",
+    "name": "Nonstick Dinner Plate Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000158",
+    "name": "Bamboo Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000159",
+    "name": "Hydrating Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000160",
+    "name": "Performance Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000161",
+    "name": "Ceramic Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000162",
+    "name": "Plush Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000163",
+    "name": "Foldable Jump Rope",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000164",
+    "name": "Wireless Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000165",
+    "name": "Raw Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000166",
+    "name": "Neoprene Dumbbell Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000167",
+    "name": "Orthopedic Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000168",
+    "name": "Cordless Drill",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000169",
+    "name": "Fragrance-Free Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000170",
+    "name": "Orthopedic Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000171",
+    "name": "Heavy-Duty Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000172",
+    "name": "4K Power Bank",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000173",
+    "name": "Extra-Virgin Pasta (case)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000174",
+    "name": "Refillable Desk Organizer",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000175",
+    "name": "4K Webcam",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000176",
+    "name": "Adjustable Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000177",
+    "name": "Pro Jump Rope",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000178",
+    "name": "4K HDMI Cable",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000179",
+    "name": "Large Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000180",
+    "name": "Sea-Salt Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000181",
+    "name": "A5 Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000182",
+    "name": "Ratcheting Utility Knife",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000183",
+    "name": "Gentle Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000184",
+    "name": "Stainless Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000185",
+    "name": "Nonstick Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000186",
+    "name": "Adjustable Jump Rope",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000187",
+    "name": "Precision Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000188",
+    "name": "16oz Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000189",
+    "name": "Cotton Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000190",
+    "name": "SPF-30 Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000191",
+    "name": "Stainless Coffee Mug Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000192",
+    "name": "Wireless Webcam",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000193",
+    "name": "Whole-Bean Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000194",
+    "name": "Portable Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000195",
+    "name": "SPF-30 Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000196",
+    "name": "Mechanical Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000197",
+    "name": "Hydrating Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000198",
+    "name": "Classic Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000199",
+    "name": "Fleece Hoodie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000200",
+    "name": "Refillable Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000201",
+    "name": "Mechanical Desk Organizer",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000202",
+    "name": "Cold-Pressed Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000203",
+    "name": "Bamboo Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000204",
+    "name": "Wooden Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000205",
+    "name": "Cold-Pressed Pasta (case)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000206",
+    "name": "Recycled Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000207",
+    "name": "USB-C Hub",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000208",
+    "name": "Raw Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000209",
+    "name": "Glass Chef Knife",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000210",
+    "name": "Mechanical Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000211",
+    "name": "Precision Utility Knife",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000212",
+    "name": "Magnetic Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000213",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000214",
+    "name": "Letter-Size Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000215",
+    "name": "Pro Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000216",
+    "name": "Letter-Size Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000217",
+    "name": "Hydrating Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000218",
+    "name": "Organic Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000219",
+    "name": "Heavy-Duty Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000220",
+    "name": "Bamboo Utensil Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000221",
+    "name": "Glass Dinner Plate Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000222",
+    "name": "Organic Joggers",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000223",
+    "name": "Durable Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000224",
+    "name": "Mechanical Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000225",
+    "name": "Cordless Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000226",
+    "name": "Heavyweight Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000227",
+    "name": "Stainless Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000228",
+    "name": "Heavy-Duty Tape Measure",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000229",
+    "name": "Organic Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000230",
+    "name": "Classic Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000231",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000232",
+    "name": "Extra-Virgin Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000233",
+    "name": "USB-C Charger",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000234",
+    "name": "Classic Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000235",
+    "name": "Adjustable Dumbbell Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000236",
+    "name": "Heavy-Duty Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000237",
+    "name": "Fleece Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000238",
+    "name": "Mechanical Desk Organizer",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000239",
+    "name": "Cordless Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000240",
+    "name": "USB-C Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000241",
+    "name": "Cast-Iron Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000242",
+    "name": "Foldable Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000243",
+    "name": "Portable Charger",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000244",
+    "name": "Stainless Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000245",
+    "name": "Adjustable Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000246",
+    "name": "Wireless Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000247",
+    "name": "Jumbo Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000248",
+    "name": "Cotton Joggers",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000249",
+    "name": "Letter-Size Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000250",
+    "name": "Glass Chef Knife",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000251",
+    "name": "Resistance Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000252",
+    "name": "Glass Coffee Mug Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000253",
+    "name": "Bamboo Dinner Plate Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000254",
+    "name": "Cold-Pressed Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000255",
+    "name": "Glass Utensil Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000256",
+    "name": "Hydrating Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000257",
+    "name": "Orthopedic Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000258",
+    "name": "Foldable Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000259",
+    "name": "A5 Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000260",
+    "name": "Mechanical Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000261",
+    "name": "Cast-Iron Coffee Mug Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000262",
+    "name": "Cast-Iron Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000263",
+    "name": "Ceramic Dinner Plate Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000264",
+    "name": "Organic Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000265",
+    "name": "Merino Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000266",
+    "name": "16oz Drill",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000267",
+    "name": "Mechanical Desk Organizer",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000268",
+    "name": "USB-C Hub",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000269",
+    "name": "Recycled Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000270",
+    "name": "Olympic Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000271",
+    "name": "Durable Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000272",
+    "name": "Whole-Bean Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000273",
+    "name": "Neoprene Dumbbell Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000274",
+    "name": "Heavy-Duty Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000275",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000276",
+    "name": "Large Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000277",
+    "name": "USB-C Mouse",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000278",
+    "name": "Wooden Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000279",
+    "name": "Whole-Bean Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000280",
+    "name": "Bluetooth Power Bank",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000281",
+    "name": "Durable Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000282",
+    "name": "Organic Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000283",
+    "name": "16oz Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000284",
+    "name": "Neoprene Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000285",
+    "name": "16oz Tape Measure",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000286",
+    "name": "Grain-Free Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000287",
+    "name": "Magnetic Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000288",
+    "name": "Magnetic Utility Knife",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000289",
+    "name": "Performance Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000290",
+    "name": "Heavyweight Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000291",
+    "name": "16oz Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000292",
+    "name": "Grain-Free Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000293",
+    "name": "4K Charger",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000294",
+    "name": "Cold-Pressed Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000295",
+    "name": "Stainless Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000296",
+    "name": "Fragrance-Free Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000297",
+    "name": "Performance Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000298",
+    "name": "Precision Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000299",
+    "name": "Gentle Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000300",
+    "name": "Cotton Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000301",
+    "name": "Gaming Charger",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000302",
+    "name": "Ratcheting Drill",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000303",
+    "name": "16oz Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000304",
+    "name": "Classic Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000305",
+    "name": "Bamboo Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000306",
+    "name": "Bluetooth Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000307",
+    "name": "Cotton Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000308",
+    "name": "Raw Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000309",
+    "name": "Gaming HDMI Cable",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000310",
+    "name": "Organic Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000311",
+    "name": "Gentle Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000312",
+    "name": "Plush Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000313",
+    "name": "Extra-Virgin Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000314",
+    "name": "Letter-Size Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000315",
+    "name": "Orthopedic Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000316",
+    "name": "Olympic Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000317",
+    "name": "STEM Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000318",
+    "name": "Vitamin-C Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000319",
+    "name": "Vitamin-C Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000320",
+    "name": "Foldable Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000321",
+    "name": "Cotton Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000322",
+    "name": "16oz Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000323",
+    "name": "Heavy-Duty Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000324",
+    "name": "Orthopedic Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000325",
+    "name": "Ceramic Mixing Bowl",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000326",
+    "name": "Refillable Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000327",
+    "name": "Resistance Dumbbell Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000328",
+    "name": "Orthopedic Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000329",
+    "name": "Performance Hoodie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000330",
+    "name": "Cotton Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000331",
+    "name": "Letter-Size Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000332",
+    "name": "Magnetic Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000333",
+    "name": "Stainless Dinner Plate Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000334",
+    "name": "Magnetic Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000335",
+    "name": "Magnetic Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000336",
+    "name": "Wireless Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000337",
+    "name": "Portable Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000338",
+    "name": "A5 Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000339",
+    "name": "Gaming Charger",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000340",
+    "name": "Gentle Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000341",
+    "name": "Pro Dumbbell Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000342",
+    "name": "Wireless Charger",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000343",
+    "name": "Fleece Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000344",
+    "name": "Portable Charger",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000345",
+    "name": "Heavy-Duty Utility Knife",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000346",
+    "name": "Bluetooth Charger",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000347",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000348",
+    "name": "Resistance Jump Rope",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000349",
+    "name": "Precision Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000350",
+    "name": "Fragrance-Free Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000351",
+    "name": "SPF-30 Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000352",
+    "name": "Wooden Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000353",
+    "name": "Gentle Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000354",
+    "name": "Raw Pasta (case)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000355",
+    "name": "Raw Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000356",
+    "name": "Ratcheting Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000357",
+    "name": "Magnetic Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000358",
+    "name": "Wooden Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000359",
+    "name": "Fragrance-Free Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000360",
+    "name": "Resistance Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000361",
+    "name": "Precision Drill",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000362",
+    "name": "Bamboo Chef Knife",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000363",
+    "name": "Whole-Bean Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000364",
+    "name": "Wireless Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000365",
+    "name": "Performance Hoodie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000366",
+    "name": "Organic Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000367",
+    "name": "Bamboo Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000368",
+    "name": "Vitamin-C Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000369",
+    "name": "Heavy-Duty Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000370",
+    "name": "Mechanical Desk Organizer",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000371",
+    "name": "4K Hub",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000372",
+    "name": "Jumbo Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000373",
+    "name": "Wooden Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000374",
+    "name": "Classic Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000375",
+    "name": "Neoprene Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000376",
+    "name": "SPF-30 Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000377",
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000378",
+    "name": "4K Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000379",
+    "name": "SPF-30 Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000380",
+    "name": "Organic Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000381",
+    "name": "Magnetic Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000382",
+    "name": "Cordless Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000383",
+    "name": "Heavy-Duty Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000384",
+    "name": "Cotton Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000385",
+    "name": "Cast-Iron Skillet",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000386",
+    "name": "Stainless Skillet",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000387",
+    "name": "Cold-Pressed Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000388",
+    "name": "Orthopedic Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000389",
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000390",
+    "name": "Gaming Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000391",
+    "name": "Performance Joggers",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000392",
+    "name": "Nonstick Skillet",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000393",
+    "name": "Organic Joggers",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000394",
+    "name": "USB-C Power Bank",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000395",
+    "name": "4K Speaker",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000396",
+    "name": "Wireless HDMI Cable",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000397",
+    "name": "Mechanical Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000398",
+    "name": "Cordless Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000399",
+    "name": "Fleece Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000400",
+    "name": "Daily Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000401",
+    "name": "Fleece Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000402",
+    "name": "Pro Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000403",
+    "name": "Ratcheting Drill",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000404",
+    "name": "Foldable Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000405",
+    "name": "Glass Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000406",
+    "name": "STEM Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000407",
+    "name": "Ratcheting Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000408",
+    "name": "Hydrating Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000409",
+    "name": "Daily Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000410",
+    "name": "Ceramic Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000411",
+    "name": "Cordless Tape Measure",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000412",
+    "name": "SPF-30 Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000413",
+    "name": "Organic Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000414",
+    "name": "Hydrating Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000415",
+    "name": "Performance Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000416",
+    "name": "Recycled Desk Organizer",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000417",
+    "name": "Plush Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000418",
+    "name": "Resistance Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000419",
+    "name": "Extra-Virgin Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000420",
+    "name": "Cordless Tape Measure",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000421",
+    "name": "Cold-Pressed Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000422",
+    "name": "Stainless Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000423",
+    "name": "Precision Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000424",
+    "name": "Mechanical Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000425",
+    "name": "A5 Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000426",
+    "name": "Resistance Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000427",
+    "name": "Extra-Virgin Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000428",
+    "name": "Stainless Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000429",
+    "name": "4K Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000430",
+    "name": "Cast-Iron Utensil Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000431",
+    "name": "Grain-Free Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000432",
+    "name": "Daily Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000433",
+    "name": "Extra-Virgin Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000434",
+    "name": "Stainless Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000435",
+    "name": "Cordless Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000436",
+    "name": "Pro Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000437",
+    "name": "Magnetic Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000438",
+    "name": "Neoprene Jump Rope",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000439",
+    "name": "Hydrating Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000440",
+    "name": "Gaming Power Bank",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000441",
+    "name": "Magnetic Tape Measure",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000442",
+    "name": "Grain-Free Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000443",
+    "name": "Large Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000444",
+    "name": "Resistance Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000445",
+    "name": "Hydrating Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000446",
+    "name": "USB-C HDMI Cable",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000447",
+    "name": "Classic Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000448",
+    "name": "Bamboo Skillet",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000449",
+    "name": "STEM Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000450",
+    "name": "Plush Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000451",
+    "name": "Grain-Free Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000452",
+    "name": "A5 Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000453",
+    "name": "Stainless Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000454",
+    "name": "Organic Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000455",
+    "name": "Organic Pasta (case)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000456",
+    "name": "Performance Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000457",
+    "name": "Grain-Free Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000458",
+    "name": "Plush Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000459",
+    "name": "Precision Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000460",
+    "name": "Portable Webcam",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000461",
+    "name": "Magnetic Drill",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000462",
+    "name": "Cotton Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000463",
+    "name": "Vitamin-C Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000464",
+    "name": "Wireless Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000465",
+    "name": "Letter-Size Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000466",
+    "name": "Sea-Salt Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000467",
+    "name": "Whole-Bean Pasta (case)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000468",
+    "name": "Fragrance-Free Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000469",
+    "name": "Plush Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000470",
+    "name": "Fragrance-Free Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000471",
+    "name": "Letter-Size Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000472",
+    "name": "Adjustable Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000473",
+    "name": "Large Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000474",
+    "name": "Vitamin-C Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000475",
+    "name": "Fragrance-Free Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000476",
+    "name": "Wireless Charger",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000477",
+    "name": "Gaming Webcam",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000478",
+    "name": "Organic Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000479",
+    "name": "Durable Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000480",
+    "name": "16oz Drill",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000481",
+    "name": "Magnetic Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000482",
+    "name": "Pro Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000483",
+    "name": "Classic Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000484",
+    "name": "Cast-Iron Chef Knife",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000485",
+    "name": "Cold-Pressed Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000486",
+    "name": "Merino Hoodie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000487",
+    "name": "Classic Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000488",
+    "name": "Heavyweight Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000489",
+    "name": "Magnetic Tape Measure",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000490",
+    "name": "Classic Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000491",
+    "name": "Foldable Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000492",
+    "name": "Jumbo Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000493",
+    "name": "Jumbo Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000494",
+    "name": "Extra-Virgin Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000495",
+    "name": "Foldable Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000496",
+    "name": "Gentle Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000497",
+    "name": "Fragrance-Free Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000498",
+    "name": "Wireless Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000499",
+    "name": "Gentle Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000500",
+    "name": "Hydrating Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000501",
+    "name": "Hydrating Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000502",
+    "name": "Whole-Bean Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000503",
+    "name": "Hydrating Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000504",
+    "name": "Magnetic Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000505",
+    "name": "Sea-Salt Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000506",
+    "name": "Cordless Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000507",
+    "name": "Heavy-Duty Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000508",
+    "name": "SPF-30 Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000509",
+    "name": "Cast-Iron Coffee Mug Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000510",
+    "name": "Glass Chef Knife",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000511",
+    "name": "4K Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000512",
+    "name": "SPF-30 Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000513",
+    "name": "Bluetooth Webcam",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000514",
+    "name": "4K Hub",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000515",
+    "name": "Hydrating Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000516",
+    "name": "Letter-Size Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000517",
+    "name": "Wireless Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000518",
+    "name": "Daily Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000519",
+    "name": "Bluetooth Charger",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000520",
+    "name": "A5 Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000521",
+    "name": "Stainless Utensil Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000522",
+    "name": "Magnetic Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000523",
+    "name": "Gentle Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000524",
+    "name": "Raw Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000525",
+    "name": "Fleece Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000526",
+    "name": "Stainless Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000527",
+    "name": "Gentle Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000528",
+    "name": "Gentle Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000529",
+    "name": "Fleece Hoodie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000530",
+    "name": "Gaming Hub",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000531",
+    "name": "Resistance Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000532",
+    "name": "Magnetic Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000533",
+    "name": "Plush Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000534",
+    "name": "Grain-Free Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000535",
+    "name": "Orthopedic Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000536",
+    "name": "Wooden Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000537",
+    "name": "Ratcheting Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000538",
+    "name": "Cordless Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000539",
+    "name": "Refillable Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000540",
+    "name": "Gentle Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000541",
+    "name": "Sea-Salt Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000542",
+    "name": "Adjustable Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000543",
+    "name": "Jumbo Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000544",
+    "name": "Wooden Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000545",
+    "name": "Refillable Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000546",
+    "name": "Heavy-Duty Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000547",
+    "name": "Ratcheting Tape Measure",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000548",
+    "name": "Ceramic Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000549",
+    "name": "Mechanical Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000550",
+    "name": "Cotton Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000551",
+    "name": "Glass Mixing Bowl",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000552",
+    "name": "Adjustable Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000553",
+    "name": "Sea-Salt Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000554",
+    "name": "Raw Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000555",
+    "name": "Stainless Utensil Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000556",
+    "name": "Refillable Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000557",
+    "name": "Durable Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000558",
+    "name": "Nonstick Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000559",
+    "name": "Large Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000560",
+    "name": "Precision Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000561",
+    "name": "Wireless Desk Organizer",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000562",
+    "name": "Pro Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000563",
+    "name": "Cold-Pressed Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000564",
+    "name": "Cast-Iron Coffee Mug Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000565",
+    "name": "Magnetic Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000566",
+    "name": "STEM Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000567",
+    "name": "Classic Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000568",
+    "name": "USB-C Speaker",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000569",
+    "name": "Neoprene Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000570",
+    "name": "Bluetooth Power Bank",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000571",
+    "name": "Large Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000572",
+    "name": "SPF-30 Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000573",
+    "name": "4K Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000574",
+    "name": "Large Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000575",
+    "name": "USB-C Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000576",
+    "name": "Hydrating Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000577",
+    "name": "Organic Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000578",
+    "name": "16oz Drill",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000579",
+    "name": "Grain-Free Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000580",
+    "name": "Cordless Drill",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000581",
+    "name": "Grain-Free Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000582",
+    "name": "Bamboo Coffee Mug Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000583",
+    "name": "Wooden Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000584",
+    "name": "Performance Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000585",
+    "name": "Olympic Dumbbell Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000586",
+    "name": "Wireless Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000587",
+    "name": "Classic Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000588",
+    "name": "Organic Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000589",
+    "name": "Magnetic Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000590",
+    "name": "Ceramic Utensil Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000591",
+    "name": "A5 Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000592",
+    "name": "Jumbo Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000593",
+    "name": "Magnetic Tape Measure",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000594",
+    "name": "Cotton Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000595",
+    "name": "Precision Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000596",
+    "name": "Resistance Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000597",
+    "name": "Gaming Power Bank",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000598",
+    "name": "Foldable Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000599",
+    "name": "Resistance Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000600",
+    "name": "Letter-Size Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000601",
+    "name": "USB-C HDMI Cable",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000602",
+    "name": "Adjustable Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000603",
+    "name": "Classic Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000604",
+    "name": "Cotton Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000605",
+    "name": "Ceramic Utensil Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000606",
+    "name": "Jumbo Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000607",
+    "name": "Large Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000608",
+    "name": "Orthopedic Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000609",
+    "name": "Jumbo Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000610",
+    "name": "USB-C HDMI Cable",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000611",
+    "name": "Gaming Mouse",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000612",
+    "name": "Ceramic Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000613",
+    "name": "Fleece Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000614",
+    "name": "Cotton Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000615",
+    "name": "Cotton Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000616",
+    "name": "Adjustable Jump Rope",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000617",
+    "name": "Organic Hoodie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000618",
+    "name": "Ratcheting Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000619",
+    "name": "Bluetooth Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000620",
+    "name": "Cast-Iron Mixing Bowl",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000621",
+    "name": "Large Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000622",
+    "name": "Extra-Virgin Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000623",
+    "name": "Magnetic Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000624",
+    "name": "Bamboo Mixing Bowl",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000625",
+    "name": "Adjustable Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000626",
+    "name": "Wooden Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000627",
+    "name": "Fragrance-Free Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000628",
+    "name": "USB-C Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000629",
+    "name": "STEM Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000630",
+    "name": "STEM Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000631",
+    "name": "Large Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000632",
+    "name": "Mechanical Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000633",
+    "name": "Nonstick Skillet",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000634",
+    "name": "Stainless Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000635",
+    "name": "Letter-Size Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000636",
+    "name": "Cotton Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000637",
+    "name": "Orthopedic Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000638",
+    "name": "Jumbo Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000639",
+    "name": "Glass Coffee Mug Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000640",
+    "name": "Bluetooth Hub",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000641",
+    "name": "Vitamin-C Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000642",
+    "name": "Grain-Free Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000643",
+    "name": "Cast-Iron Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000644",
+    "name": "Ratcheting Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000645",
+    "name": "Heavyweight Hoodie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000646",
+    "name": "Cast-Iron Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000647",
+    "name": "Daily Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000648",
+    "name": "Raw Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000649",
+    "name": "Refillable Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000650",
+    "name": "4K HDMI Cable",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000651",
+    "name": "Durable Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000652",
+    "name": "Glass Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000653",
+    "name": "Fleece Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000654",
+    "name": "4K Hub",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000655",
+    "name": "4K Mouse",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000656",
+    "name": "Large Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000657",
+    "name": "Cordless Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000658",
+    "name": "A5 Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000659",
+    "name": "16oz Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000660",
+    "name": "Raw Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000661",
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000662",
+    "name": "Grain-Free Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000663",
+    "name": "Wooden Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000664",
+    "name": "Nonstick Dinner Plate Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000665",
+    "name": "Portable Hub",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000666",
+    "name": "Daily Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000667",
+    "name": "Large Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000668",
+    "name": "Gaming Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000669",
+    "name": "Foldable Dumbbell Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000670",
+    "name": "Portable Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000671",
+    "name": "4K Speaker",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000672",
+    "name": "SPF-30 Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000673",
+    "name": "Cold-Pressed Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000674",
+    "name": "A5 Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000675",
+    "name": "Recycled Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000676",
+    "name": "Stainless Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000677",
+    "name": "Raw Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000678",
+    "name": "Neoprene Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000679",
+    "name": "Bluetooth Webcam",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000680",
+    "name": "Bamboo Skillet",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000681",
+    "name": "Large Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000682",
+    "name": "Precision Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000683",
+    "name": "Portable Power Bank",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000684",
+    "name": "Bamboo Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000685",
+    "name": "USB-C Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000686",
+    "name": "Heavy-Duty Drill",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000687",
+    "name": "Vitamin-C Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000688",
+    "name": "Cast-Iron Coffee Mug Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000689",
+    "name": "Refillable Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000690",
+    "name": "Cotton Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000691",
+    "name": "A5 Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000692",
+    "name": "Magnetic Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000693",
+    "name": "Stainless Utensil Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000694",
+    "name": "Fleece Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000695",
+    "name": "Magnetic Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000696",
+    "name": "Cold-Pressed Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000697",
+    "name": "Fleece Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000698",
+    "name": "Recycled Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000699",
+    "name": "Precision Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000700",
+    "name": "STEM Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000701",
+    "name": "Heavy-Duty Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000702",
+    "name": "A5 Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000703",
+    "name": "Hydrating Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000704",
+    "name": "Portable Hub",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000705",
+    "name": "Cordless Utility Knife",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000706",
+    "name": "Magnetic Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000707",
+    "name": "Ratcheting Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000708",
+    "name": "SPF-30 Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000709",
+    "name": "Foldable Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000710",
+    "name": "Heavyweight Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000711",
+    "name": "STEM Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000712",
+    "name": "Portable Webcam",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000713",
+    "name": "Heavy-Duty Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000714",
+    "name": "Portable Charger",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000715",
+    "name": "Vitamin-C Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000716",
+    "name": "Sea-Salt Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000717",
+    "name": "Foldable Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000718",
+    "name": "Adjustable Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000719",
+    "name": "Sea-Salt Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000720",
+    "name": "Ratcheting Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000721",
+    "name": "Mechanical Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000722",
+    "name": "Cold-Pressed Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000723",
+    "name": "Cast-Iron Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000724",
+    "name": "Precision Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000725",
+    "name": "Fleece Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000726",
+    "name": "Heavyweight Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000727",
+    "name": "Orthopedic Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000728",
+    "name": "Magnetic Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000729",
+    "name": "Vitamin-C Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000730",
+    "name": "Stainless Utensil Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000731",
+    "name": "Ratcheting Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000732",
+    "name": "Hydrating Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000733",
+    "name": "Nonstick Skillet",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000734",
+    "name": "Bluetooth Mouse",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000735",
+    "name": "Classic Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000736",
+    "name": "Jumbo Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000737",
+    "name": "Heavyweight Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000738",
+    "name": "Portable Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000739",
+    "name": "Neoprene Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000740",
+    "name": "Sea-Salt Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000741",
+    "name": "Recycled Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000742",
+    "name": "Vitamin-C Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000743",
+    "name": "Merino Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000744",
+    "name": "Cotton Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000745",
+    "name": "Cotton Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000746",
+    "name": "Vitamin-C Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000747",
+    "name": "A5 Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000748",
+    "name": "Orthopedic Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000749",
+    "name": "Gentle Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000750",
+    "name": "Cast-Iron Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000751",
+    "name": "Mechanical Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000752",
+    "name": "Hydrating Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000753",
+    "name": "Plush Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000754",
+    "name": "Olympic Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000755",
+    "name": "Cast-Iron Utensil Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000756",
+    "name": "Bamboo Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000757",
+    "name": "Cotton Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000758",
+    "name": "Recycled Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000759",
+    "name": "Grain-Free Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000760",
+    "name": "Letter-Size Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000761",
+    "name": "Raw Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000762",
+    "name": "Organic Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000763",
+    "name": "Neoprene Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000764",
+    "name": "Extra-Virgin Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000765",
+    "name": "Durable Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000766",
+    "name": "Cast-Iron Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000767",
+    "name": "Magnetic Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000768",
+    "name": "Resistance Jump Rope",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000769",
+    "name": "Refillable Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000770",
+    "name": "Wireless Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000771",
+    "name": "Recycled Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000772",
+    "name": "Orthopedic Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000773",
+    "name": "Wireless Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000774",
+    "name": "Stainless Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000775",
+    "name": "Cotton Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000776",
+    "name": "Hydrating Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000777",
+    "name": "Performance Joggers",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000778",
+    "name": "Performance Hoodie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000779",
+    "name": "Gentle Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000780",
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000781",
+    "name": "Wooden Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000782",
+    "name": "Heavy-Duty Utility Knife",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000783",
+    "name": "USB-C Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000784",
+    "name": "Bluetooth Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000785",
+    "name": "Portable Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000786",
+    "name": "Fleece Joggers",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000787",
+    "name": "Stainless Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000788",
+    "name": "Fragrance-Free Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000789",
+    "name": "Wireless Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000790",
+    "name": "Cotton Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000791",
+    "name": "Cold-Pressed Pasta (case)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000792",
+    "name": "Vitamin-C Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000793",
+    "name": "Extra-Virgin Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000794",
+    "name": "Classic Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000795",
+    "name": "SPF-30 Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000796",
+    "name": "Grain-Free Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000797",
+    "name": "Grain-Free Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000798",
+    "name": "Orthopedic Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000799",
+    "name": "Cotton Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000800",
+    "name": "Organic Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000801",
+    "name": "STEM Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000802",
+    "name": "Whole-Bean Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000803",
+    "name": "Whole-Bean Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000804",
+    "name": "Mechanical Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000805",
+    "name": "Cordless Screwdriver Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000806",
+    "name": "Gaming Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000807",
+    "name": "Mechanical Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000808",
+    "name": "Fleece Hoodie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000809",
+    "name": "STEM Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000810",
+    "name": "Stainless Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000811",
+    "name": "Fragrance-Free Sunscreen",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000812",
+    "name": "Cotton Hoodie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000813",
+    "name": "Cordless Tape Measure",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000814",
+    "name": "Magnetic Utility Knife",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000815",
+    "name": "Magnetic Wrench Set",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000816",
+    "name": "Wooden Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000817",
+    "name": "Extra-Virgin Pasta (case)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000818",
+    "name": "4K Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000819",
+    "name": "Gaming Speaker",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000820",
+    "name": "Cold-Pressed Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000821",
+    "name": "Wireless HDMI Cable",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000822",
+    "name": "Daily Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000823",
+    "name": "Sea-Salt Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000824",
+    "name": "Large Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000825",
+    "name": "Letter-Size Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000826",
+    "name": "Hydrating Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000827",
+    "name": "Cotton Hoodie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000828",
+    "name": "STEM Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000829",
+    "name": "Gentle Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000830",
+    "name": "Organic Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000831",
+    "name": "Ceramic Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000832",
+    "name": "Magnetic Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000833",
+    "name": "Stainless Chew Toy",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000834",
+    "name": "Hydrating Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000835",
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000836",
+    "name": "4K Mouse",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000837",
+    "name": "Mechanical Desk Organizer",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000838",
+    "name": "Organic Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000839",
+    "name": "Cordless Tape Measure",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000840",
+    "name": "Recycled Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000841",
+    "name": "Mechanical Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000842",
+    "name": "Magnetic Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000843",
+    "name": "Classic Tile Set",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000844",
+    "name": "Cordless Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000845",
+    "name": "Cast-Iron Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000846",
+    "name": "Organic Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000847",
+    "name": "Orthopedic Food Bowl Set",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000848",
+    "name": "Daily Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000849",
+    "name": "Bamboo Skillet",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000850",
+    "name": "Resistance Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000851",
+    "name": "Foldable Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000852",
+    "name": "Foldable Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000853",
+    "name": "Organic Trail Mix (3 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000854",
+    "name": "Gentle Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000855",
+    "name": "Gaming Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000856",
+    "name": "Ratcheting Utility Knife",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000857",
+    "name": "Organic Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000858",
+    "name": "Raw Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000859",
+    "name": "Precision Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000860",
+    "name": "Olympic Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000861",
+    "name": "Jumbo Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000862",
+    "name": "STEM Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000863",
+    "name": "Sea-Salt Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000864",
+    "name": "Orthopedic Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000865",
+    "name": "Nonstick Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000866",
+    "name": "Whole-Bean Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000867",
+    "name": "Mechanical Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000868",
+    "name": "Gentle Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000869",
+    "name": "Heavy-Duty Level",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000870",
+    "name": "Cotton Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000871",
+    "name": "Nonstick Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000872",
+    "name": "Organic Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000873",
+    "name": "4K Webcam",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000874",
+    "name": "Grain-Free Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000875",
+    "name": "Organic Pasta (case)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000876",
+    "name": "Fleece Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000877",
+    "name": "Organic Crew Tee",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000878",
+    "name": "Raw Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000879",
+    "name": "Merino Beanie",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000880",
+    "name": "Ceramic Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000881",
+    "name": "Recycled Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000882",
+    "name": "Merino Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000883",
+    "name": "Magnetic Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000884",
+    "name": "Cold-Pressed Pasta (case)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000885",
+    "name": "Vitamin-C Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000886",
+    "name": "Fragrance-Free Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000887",
+    "name": "Vitamin-C Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000888",
+    "name": "Refillable Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000889",
+    "name": "Bamboo Skillet",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000890",
+    "name": "Portable Speaker",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000891",
+    "name": "A5 Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000892",
+    "name": "Adjustable Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000893",
+    "name": "Adjustable Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000894",
+    "name": "Glass Mixing Bowl",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000895",
+    "name": "Foldable Jump Rope",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000896",
+    "name": "Wooden Building Blocks",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000897",
+    "name": "Whole-Bean Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000898",
+    "name": "Adjustable Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000899",
+    "name": "Cast-Iron Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000900",
+    "name": "Cotton Dog Food (15 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000901",
+    "name": "Magnetic Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000902",
+    "name": "Stainless Cat Litter (20 lb)",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000903",
+    "name": "Letter-Size Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000904",
+    "name": "Fragrance-Free Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000905",
+    "name": "Plush Art Kit",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000906",
+    "name": "Recycled Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000907",
+    "name": "Daily Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000908",
+    "name": "Stainless Sauce Pan",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000909",
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000910",
+    "name": "Heavyweight Socks (6-pack)",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000911",
+    "name": "Cast-Iron Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000912",
+    "name": "A5 Notebook",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000913",
+    "name": "Vitamin-C Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000914",
+    "name": "Pro Jump Rope",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000915",
+    "name": "Foldable Water Bottle",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000916",
+    "name": "Cast-Iron Dinner Plate Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000917",
+    "name": "Magnetic Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000918",
+    "name": "Cotton Joggers",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000919",
+    "name": "Jumbo Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000920",
+    "name": "Durable Pet Bed",
+    "category": "Pet",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000921",
+    "name": "Portable Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000922",
+    "name": "Olympic Dumbbell Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000923",
+    "name": "Cotton Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000924",
+    "name": "4K Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000925",
+    "name": "Plush Board Game",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000926",
+    "name": "Mechanical Printer Paper",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000927",
+    "name": "Olympic Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000928",
+    "name": "4K HDMI Cable",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000929",
+    "name": "Adjustable Band Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000930",
+    "name": "STEM Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000931",
+    "name": "Sea-Salt Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000932",
+    "name": "Heavy-Duty Hammer",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000933",
+    "name": "Gentle Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000934",
+    "name": "Adjustable Kettlebell",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000935",
+    "name": "4K Power Bank",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000936",
+    "name": "Portable Earbuds",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000937",
+    "name": "SPF-30 Shampoo",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000938",
+    "name": "Cast-Iron Dinner Plate Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000939",
+    "name": "Gaming HDMI Cable",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000940",
+    "name": "Bamboo Cutting Board",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000941",
+    "name": "Whole-Bean Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000942",
+    "name": "Cold-Pressed Granola (5 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000943",
+    "name": "Refillable Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000944",
+    "name": "Olympic Yoga Mat",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000945",
+    "name": "Recycled Pen (12-pack)",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000946",
+    "name": "SPF-30 Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000947",
+    "name": "Fragrance-Free Cleanser",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000948",
+    "name": "Jumbo Puzzle (1000 pc)",
+    "category": "Toys",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000949",
+    "name": "Merino Joggers",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000950",
+    "name": "Bluetooth Keyboard",
+    "category": "Electronics",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000951",
+    "name": "Recycled Stapler",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000952",
+    "name": "Merino Henley",
+    "category": "Apparel",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000953",
+    "name": "Mechanical Binder Set",
+    "category": "Office",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000954",
+    "name": "Precision Utility Knife",
+    "category": "Tools",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000955",
+    "name": "Extra-Virgin Olive Oil (1 L)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000956",
+    "name": "Fragrance-Free Moisturizer",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000957",
+    "name": "Raw Almond Butter",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000958",
+    "name": "Olympic Dumbbell Set",
+    "category": "Sports",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000959",
+    "name": "Fragrance-Free Lip Balm (3-pack)",
+    "category": "Beauty",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000960",
+    "name": "Bamboo Storage Set",
+    "category": "Home & Kitchen",
+    "kind": "common"
+  },
+  {
+    "product_id": "SKU-000961",
+    "name": "Organic Honey (2 lb)",
+    "category": "Grocery",
+    "kind": "common"
+  },
+  {
+    "product_id": "AVOCADO-HASS-CASE",
+    "name": "Hass Avocados (case of 48)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "San Diego, CA"
+  },
+  {
+    "product_id": "RICE-CALROSE-25LB",
+    "name": "Calrose Medium-Grain Rice (25 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Sacramento, CA"
+  },
+  {
+    "product_id": "COFFEE-PNW-ROAST-5LB",
+    "name": "Pacific Northwest Dark Roast Coffee (5 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Seattle, WA"
+  },
+  {
+    "product_id": "BBQ-RUB-TEXAS-1LB",
+    "name": "Central Texas Brisket Rub (1 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Austin, TX"
+  },
+  {
+    "product_id": "OILFIELD-VALVE-GATE-6IN",
+    "name": "6-in Cast-Steel Gate Valve",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Houston, TX"
+  },
+  {
+    "product_id": "PEACH-GA-CASE",
+    "name": "Georgia Freestone Peaches (case)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Atlanta, GA"
+  },
+  {
+    "product_id": "TEXTILE-COTTON-BOLT",
+    "name": "Cotton Broadcloth (50-yd bolt)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "New York, NY"
+  },
+  {
+    "product_id": "COAL-APPALACHIAN-LUMP",
+    "name": "Appalachian Lump Coal (ton)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Charleston, WV"
+  },
+  {
+    "product_id": "COAL-APPALACHIAN-STEAM",
+    "name": "Appalachian Steam Coal (ton)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Charleston, WV"
+  },
+  {
+    "product_id": "LUMBER-CEDAR-2X4-8FT",
+    "name": "Western Red Cedar 2x4x8",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Vancouver, BC"
+  },
+  {
+    "product_id": "LUMBER-DOUGFIR-2X6-10FT",
+    "name": "Douglas Fir 2x6x10",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Vancouver, BC"
+  },
+  {
+    "product_id": "TEQUILA-BLANCO-750",
+    "name": "100% Agave Tequila Blanco (750 ml)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Guadalajara, JAL"
+  },
+  {
+    "product_id": "AGAVE-SYRUP-1L",
+    "name": "Blue Agave Syrup (1 L)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Guadalajara, JAL"
+  },
+  {
+    "product_id": "STEEL-IBEAM-W8X10",
+    "name": "Structural Steel I-Beam W8x10 (20 ft)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Pittsburgh, PA"
+  },
+  {
+    "product_id": "CHOCOLATE-DARK-10LB",
+    "name": "Dark Chocolate Couverture (10 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Hershey, PA"
+  },
+  {
+    "product_id": "SCALLOP-SEA-5LB",
+    "name": "Day-Boat Sea Scallops (5 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Boston, MA"
+  },
+  {
+    "product_id": "LOBSTER-MAINE-LIVE",
+    "name": "Live Maine Lobster (1.25 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Portland, ME"
+  },
+  {
+    "product_id": "BLUEBERRY-WILD-FROZEN-5LB",
+    "name": "Wild Blueberries, frozen (5 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Portland, ME"
+  },
+  {
+    "product_id": "MAPLE-SYRUP-GRADEA-1GAL",
+    "name": "Grade A Maple Syrup (1 gal)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Burlington, VT"
+  },
+  {
+    "product_id": "AUTOPART-BRAKE-ROTOR",
+    "name": "Vented Brake Rotor (front)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Detroit, MI"
+  },
+  {
+    "product_id": "AUTOPART-ALTERNATOR-130A",
+    "name": "130A Alternator (reman)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Detroit, MI"
+  },
+  {
+    "product_id": "CHEESE-CHEDDAR-AGED-5LB",
+    "name": "Aged Wisconsin Cheddar (5 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Green Bay, WI"
+  },
+  {
+    "product_id": "WHISKEY-TENN-750",
+    "name": "Tennessee Whiskey (750 ml)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Nashville, TN"
+  },
+  {
+    "product_id": "BOURBON-KY-750",
+    "name": "Kentucky Straight Bourbon (750 ml)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Louisville, KY"
+  },
+  {
+    "product_id": "COTTON-BALE-480LB",
+    "name": "Cotton Bale (480 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Memphis, TN"
+  },
+  {
+    "product_id": "ONION-VIDALIA-40LB",
+    "name": "Vidalia Sweet Onions (40 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Vidalia, GA"
+  },
+  {
+    "product_id": "ORANGE-FL-CASE",
+    "name": "Florida Valencia Oranges (case)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Miami, FL"
+  },
+  {
+    "product_id": "HOTSAUCE-LA-CASE",
+    "name": "Louisiana Pepper Hot Sauce (case of 12)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "New Orleans, LA"
+  },
+  {
+    "product_id": "BEEF-RIBEYE-CASE",
+    "name": "Corn-Fed Ribeye Steaks (case)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Omaha, NE"
+  },
+  {
+    "product_id": "CORN-SEED-50LB",
+    "name": "Field Corn Seed (50 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Des Moines, IA"
+  },
+  {
+    "product_id": "WHEAT-HARDRED-50LB",
+    "name": "Hard Red Winter Wheat (50 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Wichita, KS"
+  },
+  {
+    "product_id": "PINEAPPLE-HI-CASE",
+    "name": "Hawaiian Pineapple (case)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Honolulu, HI"
+  },
+  {
+    "product_id": "MACADAMIA-HI-5LB",
+    "name": "Hawaiian Macadamia Nuts (5 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Honolulu, HI"
+  },
+  {
+    "product_id": "SALMON-SOCKEYE-FROZEN-10LB",
+    "name": "Wild Sockeye Salmon, frozen (10 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Anchorage, AK"
+  },
+  {
+    "product_id": "WINE-CAB-NAPA-750",
+    "name": "Napa Valley Cabernet Sauvignon (750 ml)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Napa, CA"
+  },
+  {
+    "product_id": "ALMONDS-CV-25LB",
+    "name": "California Almonds (25 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Fresno, CA"
+  },
+  {
+    "product_id": "CHILE-HATCH-GREEN-25LB",
+    "name": "Roasted Hatch Green Chile (25 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Albuquerque, NM"
+  },
+  {
+    "product_id": "POTATO-RUSSET-50LB",
+    "name": "Idaho Russet Potatoes (50 lb)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Boise, ID"
+  },
+  {
+    "product_id": "BEEF-ALBERTA-CASE",
+    "name": "Alberta AAA Beef (case)",
+    "category": "Regional Specialty",
+    "kind": "specialty",
+    "warehouse": "Calgary, AB"
+  }
+]

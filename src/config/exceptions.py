@@ -32,6 +32,9 @@ class UnresolvedDeliveryAddressException(CreateOrderException):
 class InsufficientInventoryException(CreateOrderException):
     pass
 
+class FailedInventoryCheckException(CreateOrderException):
+    pass
+
 # ====== Get Order exceptions ======
 class UnrecognizedOrderException(GetOrderException):
     pass

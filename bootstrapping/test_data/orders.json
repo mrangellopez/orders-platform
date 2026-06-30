@@ -1,0 +1,576 @@
+[
+  {
+    "order_id": "28ef25b7-1644-58b3-a4d0-97705252ae3b",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "173.14",
+    "status": "CONFIRMED",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": "9c6c6415-b057-5dfe-9a3f-44d21da9f0d9",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-06-28T16:00:00+00:00"
+  },
+  {
+    "order_id": "3c745f14-4c92-5efb-8aa4-0cf90b3766c5",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "147.73",
+    "status": "CONFIRMED",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": "2bd671aa-9147-571f-9396-b51582a5afda",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-06-22T09:00:00+00:00"
+  },
+  {
+    "order_id": "a90575c5-50c0-5c5b-9d59-78b1ab3a0a13",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "66.27",
+    "status": "CANCELLED",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": "9418356e-cb5c-507e-a358-1f5981d81602",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-06-18T10:00:00+00:00"
+  },
+  {
+    "order_id": "e2dd2292-da00-5351-85eb-fcd4ec0d0136",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "112.83",
+    "status": "FAILED",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": "1c20e16e-fc2b-599f-8d16-72a8f26beb87",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-06-16T15:00:00+00:00"
+  },
+  {
+    "order_id": "1a8885ea-da4b-5da4-8ca8-125f0834e122",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "713.78",
+    "status": "COMPLETED",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": "7fcd679c-a15b-51a7-810f-35a14a306ddb",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-06-14T16:00:00+00:00"
+  },
+  {
+    "order_id": "d6d55c90-8280-5d63-917c-638d71c6d59e",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "201.85",
+    "status": "CONFIRMED",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": "e8eef67d-c985-5a5a-8506-a5aefe6b19e6",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-06-11T05:00:00+00:00"
+  },
+  {
+    "order_id": "29acaf43-b1ce-53a0-9435-28adb8c369bc",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "453.56",
+    "status": "CONFIRMED",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": "bf428fac-2187-5881-899d-fc84c74bf977",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-06-07T11:00:00+00:00"
+  },
+  {
+    "order_id": "85cddca8-4875-5af4-8dc7-91bad7696d4a",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "230.51",
+    "status": "CANCELLED",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": "1fcb3bf1-0894-5931-a569-6a0d0241324e",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-06-03T07:00:00+00:00"
+  },
+  {
+    "order_id": "2eacdcf3-ff01-5657-b63e-73066f15bded",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "141.08",
+    "status": "FAILED",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": "71842b07-01c7-5764-868e-afea2dc585ab",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-05-28T13:00:00+00:00"
+  },
+  {
+    "order_id": "04524d59-0e25-5cdf-8297-ba3174446da8",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "487.80",
+    "status": "COMPLETED",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": "d5da9c20-c490-5124-b7fb-9b83ffa9edad",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-05-23T05:00:00+00:00"
+  },
+  {
+    "order_id": "b5c352a2-e16c-544e-9bd4-a89e69a975f9",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "200.57",
+    "status": "CONFIRMED",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": "b047888f-b747-5678-892a-a3f26b8338de",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-05-18T08:00:00+00:00"
+  },
+  {
+    "order_id": "819c09c2-4c40-5a39-a3de-67761247201a",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "125.62",
+    "status": "CONFIRMED",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": "c6fbddc3-209b-5a2a-bc6a-7d2cc1a3957e",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-05-12T10:00:00+00:00"
+  },
+  {
+    "order_id": "6c7574f4-1d79-5a0e-bd23-ac09779ec653",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "74.34",
+    "status": "PENDING",
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "payment_id": null,
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-06-28T15:00:00+00:00"
+  },
+  {
+    "order_id": "a5bf9214-6d87-50ab-a89a-ec96ffb82551",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "amount": "660.00",
+    "status": "COMPLETED",
+    "warehouse_id": "e2a9ae6a-6ca7-500e-abdf-ba019ade1dc2",
+    "payment_id": "25b105bf-3cc0-5021-b716-63132f594549",
+    "delivery_address": "742 Saguaro Ridge Dr, Mesa, AZ 85205",
+    "delivery_coordinates": [
+      -111.8315,
+      33.4152
+    ],
+    "created_at": "2026-05-19T17:00:00+00:00"
+  },
+  {
+    "order_id": "8f8ba501-9583-53bf-8d11-0dafb4ceb2b8",
+    "customer_id": "a8eeb16b-ef9f-5353-a2cc-bb1bbbaf0052",
+    "amount": "408.86",
+    "status": "CONFIRMED",
+    "warehouse_id": "64b06bab-b32b-5132-b813-7dfb11ee41d9",
+    "payment_id": "4f99de16-f20a-54b6-851f-a7c5a3d920ad",
+    "delivery_address": "1180 Bunker Hill Ave, Los Angeles, CA 90017",
+    "delivery_coordinates": [
+      -118.2615,
+      34.0549
+    ],
+    "created_at": "2026-06-26T12:00:00+00:00"
+  },
+  {
+    "order_id": "376b119b-0f88-5774-a73a-d885c0ad63f3",
+    "customer_id": "a8eeb16b-ef9f-5353-a2cc-bb1bbbaf0052",
+    "amount": "65.84",
+    "status": "COMPLETED",
+    "warehouse_id": "64b06bab-b32b-5132-b813-7dfb11ee41d9",
+    "payment_id": "e711c1aa-64f6-5d39-bee5-b004498e3f8b",
+    "delivery_address": "1180 Bunker Hill Ave, Los Angeles, CA 90017",
+    "delivery_coordinates": [
+      -118.2615,
+      34.0549
+    ],
+    "created_at": "2026-06-23T15:00:00+00:00"
+  },
+  {
+    "order_id": "dcd071d2-f06f-5650-baf2-822f6988daeb",
+    "customer_id": "a8eeb16b-ef9f-5353-a2cc-bb1bbbaf0052",
+    "amount": "162.42",
+    "status": "CANCELLED",
+    "warehouse_id": "64b06bab-b32b-5132-b813-7dfb11ee41d9",
+    "payment_id": "6ef564ea-4051-58f3-90f7-c64eba436ec9",
+    "delivery_address": "1180 Bunker Hill Ave, Los Angeles, CA 90017",
+    "delivery_coordinates": [
+      -118.2615,
+      34.0549
+    ],
+    "created_at": "2026-06-21T07:00:00+00:00"
+  },
+  {
+    "order_id": "20408d78-e084-5990-a37f-c65f5ccf40cf",
+    "customer_id": "5b3dd12a-9746-509a-8fdb-fe401fb584da",
+    "amount": "374.20",
+    "status": "CONFIRMED",
+    "warehouse_id": "b4fb9fe3-4440-5f43-aad6-15eb4e40d6ed",
+    "payment_id": "bcd53941-9a7c-5a54-a780-dfaefa3ad7aa",
+    "delivery_address": "55 Greenwich St, Apt 12B, New York, NY 10006",
+    "delivery_coordinates": [
+      -74.0143,
+      40.7081
+    ],
+    "created_at": "2026-06-25T21:00:00+00:00"
+  },
+  {
+    "order_id": "d5e5fce8-5337-5e71-86d4-a00d41de5feb",
+    "customer_id": "5b3dd12a-9746-509a-8fdb-fe401fb584da",
+    "amount": "126.87",
+    "status": "COMPLETED",
+    "warehouse_id": "b4fb9fe3-4440-5f43-aad6-15eb4e40d6ed",
+    "payment_id": "84ea5bda-8570-510b-97e0-95bada7f4655",
+    "delivery_address": "55 Greenwich St, Apt 12B, New York, NY 10006",
+    "delivery_coordinates": [
+      -74.0143,
+      40.7081
+    ],
+    "created_at": "2026-06-25T03:00:00+00:00"
+  },
+  {
+    "order_id": "a0c1967f-a861-5b17-920d-8892cb378ff5",
+    "customer_id": "5b3dd12a-9746-509a-8fdb-fe401fb584da",
+    "amount": "432.51",
+    "status": "CANCELLED",
+    "warehouse_id": "b4fb9fe3-4440-5f43-aad6-15eb4e40d6ed",
+    "payment_id": "31b9b118-51bd-5736-8ac8-8ff53462465c",
+    "delivery_address": "55 Greenwich St, Apt 12B, New York, NY 10006",
+    "delivery_coordinates": [
+      -74.0143,
+      40.7081
+    ],
+    "created_at": "2026-06-20T09:00:00+00:00"
+  },
+  {
+    "order_id": "75123437-6905-5469-87e7-9095d72a3070",
+    "customer_id": "6ecb93d6-e97c-51c2-b89e-fe938a905a91",
+    "amount": "448.64",
+    "status": "CONFIRMED",
+    "warehouse_id": "1dbac250-5415-5975-bd5a-433c62db427d",
+    "payment_id": "93290e8c-c0a7-506b-9d89-50d822fd149a",
+    "delivery_address": "3309 N Lakewood Ave, Chicago, IL 60657",
+    "delivery_coordinates": [
+      -87.6571,
+      41.9412
+    ],
+    "created_at": "2026-06-28T06:00:00+00:00"
+  },
+  {
+    "order_id": "79c22511-3080-5a9d-bbd3-22e2797fb097",
+    "customer_id": "6ecb93d6-e97c-51c2-b89e-fe938a905a91",
+    "amount": "436.06",
+    "status": "COMPLETED",
+    "warehouse_id": "1dbac250-5415-5975-bd5a-433c62db427d",
+    "payment_id": "f5c60bf5-c52e-5b1e-a52b-e277d31bfad4",
+    "delivery_address": "3309 N Lakewood Ave, Chicago, IL 60657",
+    "delivery_coordinates": [
+      -87.6571,
+      41.9412
+    ],
+    "created_at": "2026-06-22T22:00:00+00:00"
+  },
+  {
+    "order_id": "edf35552-db8c-5f8c-830f-0b32b35e7cb8",
+    "customer_id": "6ecb93d6-e97c-51c2-b89e-fe938a905a91",
+    "amount": "308.85",
+    "status": "CANCELLED",
+    "warehouse_id": "1dbac250-5415-5975-bd5a-433c62db427d",
+    "payment_id": "8a5be2e4-80fc-563b-ae4d-d99739dc014a",
+    "delivery_address": "3309 N Lakewood Ave, Chicago, IL 60657",
+    "delivery_coordinates": [
+      -87.6571,
+      41.9412
+    ],
+    "created_at": "2026-06-22T01:00:00+00:00"
+  },
+  {
+    "order_id": "6672b189-fc97-516e-a4f3-bb274ffbb605",
+    "customer_id": "f757aaf7-6b7f-5620-803f-887edab4d289",
+    "amount": "68.71",
+    "status": "CONFIRMED",
+    "warehouse_id": "42c3cafa-e147-548c-9ed7-73953ab352a9",
+    "payment_id": "3674a281-c990-5ade-a146-fc567ea2bd77",
+    "delivery_address": "418 Fremont Pl, Seattle, WA 98109",
+    "delivery_coordinates": [
+      -122.35,
+      47.626
+    ],
+    "created_at": "2026-06-27T08:00:00+00:00"
+  },
+  {
+    "order_id": "be7736e6-03ce-50e3-aeea-5c27e4e7a556",
+    "customer_id": "f757aaf7-6b7f-5620-803f-887edab4d289",
+    "amount": "163.37",
+    "status": "COMPLETED",
+    "warehouse_id": "42c3cafa-e147-548c-9ed7-73953ab352a9",
+    "payment_id": "b5559b6c-46ce-5f89-a027-ab6568275aec",
+    "delivery_address": "418 Fremont Pl, Seattle, WA 98109",
+    "delivery_coordinates": [
+      -122.35,
+      47.626
+    ],
+    "created_at": "2026-06-24T02:00:00+00:00"
+  },
+  {
+    "order_id": "26cb93fa-3d52-5df9-b0b8-e34177d9a0f3",
+    "customer_id": "f757aaf7-6b7f-5620-803f-887edab4d289",
+    "amount": "408.14",
+    "status": "CANCELLED",
+    "warehouse_id": "42c3cafa-e147-548c-9ed7-73953ab352a9",
+    "payment_id": "a1413e1f-cda7-5581-8fbe-f8b63fb435e7",
+    "delivery_address": "418 Fremont Pl, Seattle, WA 98109",
+    "delivery_coordinates": [
+      -122.35,
+      47.626
+    ],
+    "created_at": "2026-06-22T14:00:00+00:00"
+  },
+  {
+    "order_id": "c20edc63-c07a-5322-b726-65ea92fd4a7a",
+    "customer_id": "4bf28785-4484-55e4-9834-ef538dc0ae8b",
+    "amount": "6.81",
+    "status": "CONFIRMED",
+    "warehouse_id": "fe8a73b7-fe9b-57ce-9bf7-916b054f9ce1",
+    "payment_id": "1bc0d735-fed3-552d-bf28-b5b84cd54872",
+    "delivery_address": "9021 Coral Way, Miami, FL 33165",
+    "delivery_coordinates": [
+      -80.365,
+      25.748
+    ],
+    "created_at": "2026-06-26T21:00:00+00:00"
+  },
+  {
+    "order_id": "46353c48-f51d-5235-8ee1-db675d307eb1",
+    "customer_id": "4bf28785-4484-55e4-9834-ef538dc0ae8b",
+    "amount": "365.62",
+    "status": "COMPLETED",
+    "warehouse_id": "fe8a73b7-fe9b-57ce-9bf7-916b054f9ce1",
+    "payment_id": "29bd21ae-81ee-574f-bec7-53586ba823a7",
+    "delivery_address": "9021 Coral Way, Miami, FL 33165",
+    "delivery_coordinates": [
+      -80.365,
+      25.748
+    ],
+    "created_at": "2026-06-24T10:00:00+00:00"
+  },
+  {
+    "order_id": "2fe6cce2-b665-58f6-8f70-ca85ce2aa81a",
+    "customer_id": "4bf28785-4484-55e4-9834-ef538dc0ae8b",
+    "amount": "68.90",
+    "status": "CANCELLED",
+    "warehouse_id": "fe8a73b7-fe9b-57ce-9bf7-916b054f9ce1",
+    "payment_id": "5dd95fc8-1768-5dc7-affe-202648d89be1",
+    "delivery_address": "9021 Coral Way, Miami, FL 33165",
+    "delivery_coordinates": [
+      -80.365,
+      25.748
+    ],
+    "created_at": "2026-06-20T10:00:00+00:00"
+  },
+  {
+    "order_id": "847357c4-2e30-5c4c-990d-ace5125d5f39",
+    "customer_id": "582453f0-8b1f-5bf6-b205-9907b5eb0c20",
+    "amount": "38.40",
+    "status": "CONFIRMED",
+    "warehouse_id": "d2e49abd-ae7f-51e5-9a48-bafcb0e73a73",
+    "payment_id": "0445f868-bac4-584c-af0c-9c17ed7c1f8a",
+    "delivery_address": "2244 Larimer St, Denver, CO 80205",
+    "delivery_coordinates": [
+      -104.9836,
+      39.757
+    ],
+    "created_at": "2026-06-26T02:00:00+00:00"
+  },
+  {
+    "order_id": "9560d17a-5edf-5338-ac79-9d1d893d6a85",
+    "customer_id": "582453f0-8b1f-5bf6-b205-9907b5eb0c20",
+    "amount": "93.17",
+    "status": "COMPLETED",
+    "warehouse_id": "d2e49abd-ae7f-51e5-9a48-bafcb0e73a73",
+    "payment_id": "964ef4cb-1827-5fee-9f86-8f0d7b582ab6",
+    "delivery_address": "2244 Larimer St, Denver, CO 80205",
+    "delivery_coordinates": [
+      -104.9836,
+      39.757
+    ],
+    "created_at": "2026-06-25T02:00:00+00:00"
+  },
+  {
+    "order_id": "58f1a33d-0ac4-5bc8-b505-44eea719e920",
+    "customer_id": "582453f0-8b1f-5bf6-b205-9907b5eb0c20",
+    "amount": "34.08",
+    "status": "CANCELLED",
+    "warehouse_id": "d2e49abd-ae7f-51e5-9a48-bafcb0e73a73",
+    "payment_id": "1e59a3e7-6167-570e-896d-c06652996297",
+    "delivery_address": "2244 Larimer St, Denver, CO 80205",
+    "delivery_coordinates": [
+      -104.9836,
+      39.757
+    ],
+    "created_at": "2026-06-20T04:00:00+00:00"
+  },
+  {
+    "order_id": "f1abecd0-f663-5c6e-b423-0b0bb3f0226b",
+    "customer_id": "14b7112a-5298-5589-9daf-f2d3a01a651c",
+    "amount": "167.27",
+    "status": "CONFIRMED",
+    "warehouse_id": "5c3d58ff-083f-5efb-8793-70dc8512bfef",
+    "payment_id": "853df68d-02ac-5c96-83c3-dbf3061c30e7",
+    "delivery_address": "771 Edgewood Ave SE, Atlanta, GA 30307",
+    "delivery_coordinates": [
+      -84.347,
+      33.753
+    ],
+    "created_at": "2026-06-28T07:00:00+00:00"
+  },
+  {
+    "order_id": "f60bc258-a77b-530e-acd1-261127087a44",
+    "customer_id": "14b7112a-5298-5589-9daf-f2d3a01a651c",
+    "amount": "131.54",
+    "status": "COMPLETED",
+    "warehouse_id": "5c3d58ff-083f-5efb-8793-70dc8512bfef",
+    "payment_id": "db3b9b42-c525-554e-88a4-0c4dd8e1cc3b",
+    "delivery_address": "771 Edgewood Ave SE, Atlanta, GA 30307",
+    "delivery_coordinates": [
+      -84.347,
+      33.753
+    ],
+    "created_at": "2026-06-23T05:00:00+00:00"
+  },
+  {
+    "order_id": "c7fbe416-2b00-579d-bb95-9e4a43f6f42f",
+    "customer_id": "14b7112a-5298-5589-9daf-f2d3a01a651c",
+    "amount": "31.96",
+    "status": "CANCELLED",
+    "warehouse_id": "5c3d58ff-083f-5efb-8793-70dc8512bfef",
+    "payment_id": "658d35bf-6bdd-5c0d-9af8-752c44668a2d",
+    "delivery_address": "771 Edgewood Ave SE, Atlanta, GA 30307",
+    "delivery_coordinates": [
+      -84.347,
+      33.753
+    ],
+    "created_at": "2026-06-22T07:00:00+00:00"
+  },
+  {
+    "order_id": "481ccc7e-50cb-55d2-9923-9b7ed37b40f5",
+    "customer_id": "4b4e0d4d-5217-5b26-b3b7-2aa47d730930",
+    "amount": "845.60",
+    "status": "CONFIRMED",
+    "warehouse_id": "dac0afae-2c6c-5469-a716-f8da17dcb007",
+    "payment_id": "5c48fd0a-7eb8-523e-bd6a-51ac954acc24",
+    "delivery_address": "1330 Westheimer Rd, Houston, TX 77006",
+    "delivery_coordinates": [
+      -95.392,
+      29.743
+    ],
+    "created_at": "2026-06-28T07:00:00+00:00"
+  },
+  {
+    "order_id": "ce5b216e-e712-5654-ab4f-d2e389284959",
+    "customer_id": "4b4e0d4d-5217-5b26-b3b7-2aa47d730930",
+    "amount": "74.28",
+    "status": "COMPLETED",
+    "warehouse_id": "dac0afae-2c6c-5469-a716-f8da17dcb007",
+    "payment_id": "c3ee298d-6cec-53e4-b589-66dad5e42698",
+    "delivery_address": "1330 Westheimer Rd, Houston, TX 77006",
+    "delivery_coordinates": [
+      -95.392,
+      29.743
+    ],
+    "created_at": "2026-06-24T15:00:00+00:00"
+  },
+  {
+    "order_id": "945bcc9f-bfbd-5df0-81d3-8471ddb77c9b",
+    "customer_id": "4b4e0d4d-5217-5b26-b3b7-2aa47d730930",
+    "amount": "362.81",
+    "status": "CANCELLED",
+    "warehouse_id": "dac0afae-2c6c-5469-a716-f8da17dcb007",
+    "payment_id": "5ae9bbc5-fdc8-5942-b3dc-390b5081b9b1",
+    "delivery_address": "1330 Westheimer Rd, Houston, TX 77006",
+    "delivery_coordinates": [
+      -95.392,
+      29.743
+    ],
+    "created_at": "2026-06-22T10:00:00+00:00"
+  },
+  {
+    "order_id": "d595d04f-75c7-5d6a-a4c9-c3cfa68c6b47",
+    "customer_id": "e62810d5-1729-5cd3-8bfc-9b604dd2c3d4",
+    "amount": "87.12",
+    "status": "CONFIRMED",
+    "warehouse_id": "3887b075-d3d0-5efb-8983-77c057ba600a",
+    "payment_id": "b28a4cdc-8aa9-54bf-a247-b6433d8e52e4",
+    "delivery_address": "260 Queen St W, Toronto, ON M5V 2A9",
+    "delivery_coordinates": [
+      -79.3884,
+      43.6489
+    ],
+    "created_at": "2026-06-27T10:00:00+00:00"
+  },
+  {
+    "order_id": "52572aab-e716-5154-b02b-25f45efc7cb5",
+    "customer_id": "e62810d5-1729-5cd3-8bfc-9b604dd2c3d4",
+    "amount": "212.50",
+    "status": "COMPLETED",
+    "warehouse_id": "3887b075-d3d0-5efb-8983-77c057ba600a",
+    "payment_id": "f68709fb-5d4b-537f-b938-d67f26e7663d",
+    "delivery_address": "260 Queen St W, Toronto, ON M5V 2A9",
+    "delivery_coordinates": [
+      -79.3884,
+      43.6489
+    ],
+    "created_at": "2026-06-23T05:00:00+00:00"
+  },
+  {
+    "order_id": "b9cca9c5-ec3f-537f-beeb-6db33c3e3cba",
+    "customer_id": "e62810d5-1729-5cd3-8bfc-9b604dd2c3d4",
+    "amount": "357.72",
+    "status": "CANCELLED",
+    "warehouse_id": "3887b075-d3d0-5efb-8983-77c057ba600a",
+    "payment_id": "ac7d534f-7e7a-561b-b202-bc159068a874",
+    "delivery_address": "260 Queen St W, Toronto, ON M5V 2A9",
+    "delivery_coordinates": [
+      -79.3884,
+      43.6489
+    ],
+    "created_at": "2026-06-20T07:00:00+00:00"
+  }
+]

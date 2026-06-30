@@ -1,5 +1,5 @@
 import httpx
-
+_CHROME_USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
 
 class AsyncHTTPClientManager:
     def __init__(
@@ -19,7 +19,10 @@ class AsyncHTTPClientManager:
         self._client = httpx.AsyncClient(
             base_url=self.base_url,
             timeout=self.timeout_s,
-            headers={"Content-Type": "application/json"},
+            headers={
+                "content-type": "application/json",
+                "user-agent": _CHROME_USER_AGENT
+            },
         )
 
     async def close(self) -> None:
