@@ -311,7 +311,7 @@ class OrdersService:
             next_order_items = await self.postgisdb.get_rows_composite(
                 table=Tables.ORDER_ITEMS,
                 where=where,
-                limit=pagination_limit,
+                limit=pagination_limit + 1,
                 composite_key_cols=composite_key_cols,
                 composite_key_vals=composite_key_vals,
                 composite_key_operator='>' if composite_key_cols and composite_key_vals else None,
@@ -320,8 +320,9 @@ class OrdersService:
             order_items.update({
                 noi['product_id']: noi['quantity'] for noi in next_order_items
             })
-            if len(next_order_items) < pagination_limit:
+            if not next_order_items or len(next_order_items) < pagination_limit + 1:
                 break
+            next_order_items.pop()
             if order_items:
                 product_ids = list(order_items.keys())
                 last_product_id = sorted(product_ids)[-1]
@@ -336,7 +337,7 @@ class OrdersService:
         pagination_token: Optional[str] = None,
         page_size: int = 80,
     ) -> tuple[list[ListOrdersOrder], Optional[str]]:
-        if page_size > MAX_PAGE_SIZE:
+        if page_size > MAX_PAGE_SIZE or page_size < 1:
             raise EXCEPTIONS.InvalidOrdersPageSizeException
         resolved_order_id = None
         if not pagination_token:
@@ -370,7 +371,7 @@ class OrdersService:
                 composite_key_vals=composite_key_vals,
                 composite_key_operator='<',
                 order_by=order_bys,
-                limit=page_size,
+                limit=page_size + 1,
             )
         except Exception:
             raise EXCEPTIONS.UnrecognizedOrdersCustomerException
@@ -379,8 +380,9 @@ class OrdersService:
             ListOrdersOrder.model_validate(o) for o in orders_rows
         ]
 
-        if not orders or len(orders) < page_size:
+        if not orders or len(orders) < page_size + 1:
             return orders, None
+        orders.pop()
         next_pagination_token = get_pagination_token_from_payload({
             'cid': customer_id,
             'oid': orders[-1].order_id,
