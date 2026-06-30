@@ -1,0 +1,19 @@
+from enum import StrEnum
+
+class PaymentStatus(StrEnum):
+    PENDING = 'PENDING'
+    AUTHORIZED = 'AUTHORIZED'
+    CANCELLED = 'CANCELLED'
+    REJECTED = 'REJECTED'
+    SETTLED = 'SETTLED'
+    FAILED = 'FAILED'
+    REFUNDED = 'REFUNDED'
+
+    UNKNOWN = 'UNKNOWN'
+
+class OrderStatus(StrEnum):
+    PENDING = "PENDING"
+    CONFIRMED = "CONFIRMED"
+    COMPLETED = "COMPLETED"
+    CANCELLED = "CANCELLED"
+    FAILED = "FAILED"

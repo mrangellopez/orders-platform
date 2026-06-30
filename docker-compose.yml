@@ -1,0 +1,33 @@
+services:
+  orders-service:
+    build: .
+    env_file:
+      - .env
+    ports:
+      - "80:80"
+    depends_on:
+      postgisdb:
+        condition: service_healthy
+    volumes:
+      - .:/app
+      - hf_cache:/cache/hf
+
+  postgisdb:
+    image: postgis/postgis:17-3.5 # Uses the specialized PostGIS image
+    platform: linux/amd64
+    container_name: postgis-db
+    env_file:
+      - .env
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U $POSTGRES_USER -d $POSTGRES_DB" ]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
+  hf_cache:

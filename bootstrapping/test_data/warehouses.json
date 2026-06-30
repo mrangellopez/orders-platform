@@ -1,0 +1,552 @@
+[
+  {
+    "warehouse_id": "64b06bab-b32b-5132-b813-7dfb11ee41d9",
+    "address": "4977 Distribution Pkwy, Los Angeles, CA",
+    "location": [
+      -118.2437,
+      34.0522
+    ],
+    "city": "Los Angeles",
+    "region": "CA",
+    "general": true
+  },
+  {
+    "warehouse_id": "997c3d51-6d9d-5923-b913-4ad4cabd5bb8",
+    "address": "3828 Distribution Pkwy, Phoenix, AZ",
+    "location": [
+      -112.074,
+      33.4484
+    ],
+    "city": "Phoenix",
+    "region": "AZ",
+    "general": true
+  },
+  {
+    "warehouse_id": "afd472d4-4370-5771-9371-0bd0f049b13e",
+    "address": "335 Distribution Pkwy, Tucson, AZ",
+    "location": [
+      -110.9747,
+      32.2226
+    ],
+    "city": "Tucson",
+    "region": "AZ",
+    "general": true
+  },
+  {
+    "warehouse_id": "dfe9dc7e-c508-5830-a5c5-0c8938140acf",
+    "address": "9298 Distribution Pkwy, Las Vegas, NV",
+    "location": [
+      -115.1398,
+      36.1699
+    ],
+    "city": "Las Vegas",
+    "region": "NV",
+    "general": true
+  },
+  {
+    "warehouse_id": "2cfc8272-adfc-538f-97fd-509eb1a4433b",
+    "address": "7927 Distribution Pkwy, San Diego, CA",
+    "location": [
+      -117.1611,
+      32.7157
+    ],
+    "city": "San Diego",
+    "region": "CA",
+    "general": true
+  },
+  {
+    "warehouse_id": "d2c256ff-9f9b-5cf5-adcd-2231cd76bc32",
+    "address": "1475 Distribution Pkwy, Sacramento, CA",
+    "location": [
+      -121.4944,
+      38.5816
+    ],
+    "city": "Sacramento",
+    "region": "CA",
+    "general": true
+  },
+  {
+    "warehouse_id": "6611f98c-53df-5a5c-8442-34914dbdb774",
+    "address": "4025 Distribution Pkwy, San Francisco, CA",
+    "location": [
+      -122.4194,
+      37.7749
+    ],
+    "city": "San Francisco",
+    "region": "CA",
+    "general": true
+  },
+  {
+    "warehouse_id": "294be7c7-276d-5fe0-a00e-805763d9a06e",
+    "address": "7279 Distribution Pkwy, Portland, OR",
+    "location": [
+      -122.6765,
+      45.5231
+    ],
+    "city": "Portland",
+    "region": "OR",
+    "general": true
+  },
+  {
+    "warehouse_id": "42c3cafa-e147-548c-9ed7-73953ab352a9",
+    "address": "3483 Distribution Pkwy, Seattle, WA",
+    "location": [
+      -122.3321,
+      47.6062
+    ],
+    "city": "Seattle",
+    "region": "WA",
+    "general": true
+  },
+  {
+    "warehouse_id": "d2e49abd-ae7f-51e5-9a48-bafcb0e73a73",
+    "address": "6380 Distribution Pkwy, Denver, CO",
+    "location": [
+      -104.9903,
+      39.7392
+    ],
+    "city": "Denver",
+    "region": "CO",
+    "general": true
+  },
+  {
+    "warehouse_id": "f2df167a-4412-5313-8f92-817689045d9f",
+    "address": "6932 Distribution Pkwy, Salt Lake City, UT",
+    "location": [
+      -111.891,
+      40.7608
+    ],
+    "city": "Salt Lake City",
+    "region": "UT",
+    "general": true
+  },
+  {
+    "warehouse_id": "4aad03b2-ae9d-5ae2-98d7-98613f66d315",
+    "address": "7607 Distribution Pkwy, Dallas, TX",
+    "location": [
+      -96.797,
+      32.7767
+    ],
+    "city": "Dallas",
+    "region": "TX",
+    "general": true
+  },
+  {
+    "warehouse_id": "3a9a707e-b2ca-58de-b390-958528479ccc",
+    "address": "7423 Distribution Pkwy, Austin, TX",
+    "location": [
+      -97.7431,
+      30.2672
+    ],
+    "city": "Austin",
+    "region": "TX",
+    "general": true
+  },
+  {
+    "warehouse_id": "dac0afae-2c6c-5469-a716-f8da17dcb007",
+    "address": "9373 Distribution Pkwy, Houston, TX",
+    "location": [
+      -95.3698,
+      29.7604
+    ],
+    "city": "Houston",
+    "region": "TX",
+    "general": true
+  },
+  {
+    "warehouse_id": "b4d9772c-e256-5ab6-ae89-477ac069f060",
+    "address": "8167 Distribution Pkwy, Oklahoma City, OK",
+    "location": [
+      -97.5164,
+      35.4676
+    ],
+    "city": "Oklahoma City",
+    "region": "OK",
+    "general": true
+  },
+  {
+    "warehouse_id": "fb53fc71-ebd9-5127-bf25-2eb7e563fef2",
+    "address": "8094 Distribution Pkwy, Kansas City, MO",
+    "location": [
+      -94.5786,
+      39.0997
+    ],
+    "city": "Kansas City",
+    "region": "MO",
+    "general": true
+  },
+  {
+    "warehouse_id": "9adb8705-18de-5bfa-84bd-9c0bed8ab01d",
+    "address": "5246 Distribution Pkwy, St. Louis, MO",
+    "location": [
+      -90.1994,
+      38.627
+    ],
+    "city": "St. Louis",
+    "region": "MO",
+    "general": true
+  },
+  {
+    "warehouse_id": "1dbac250-5415-5975-bd5a-433c62db427d",
+    "address": "7573 Distribution Pkwy, Chicago, IL",
+    "location": [
+      -87.6298,
+      41.8781
+    ],
+    "city": "Chicago",
+    "region": "IL",
+    "general": true
+  },
+  {
+    "warehouse_id": "3df60a5f-1713-57ea-8f18-43f1f3ad70b3",
+    "address": "8321 Distribution Pkwy, Minneapolis, MN",
+    "location": [
+      -93.265,
+      44.9778
+    ],
+    "city": "Minneapolis",
+    "region": "MN",
+    "general": true
+  },
+  {
+    "warehouse_id": "5c3d58ff-083f-5efb-8793-70dc8512bfef",
+    "address": "4527 Distribution Pkwy, Atlanta, GA",
+    "location": [
+      -84.388,
+      33.749
+    ],
+    "city": "Atlanta",
+    "region": "GA",
+    "general": true
+  },
+  {
+    "warehouse_id": "11456046-742f-51f4-b005-e61498d3bb1d",
+    "address": "9054 Distribution Pkwy, Charlotte, NC",
+    "location": [
+      -80.8431,
+      35.2271
+    ],
+    "city": "Charlotte",
+    "region": "NC",
+    "general": true
+  },
+  {
+    "warehouse_id": "fe8a73b7-fe9b-57ce-9bf7-916b054f9ce1",
+    "address": "2041 Distribution Pkwy, Orlando, FL",
+    "location": [
+      -81.3792,
+      28.5383
+    ],
+    "city": "Orlando",
+    "region": "FL",
+    "general": true
+  },
+  {
+    "warehouse_id": "b4fb9fe3-4440-5f43-aad6-15eb4e40d6ed",
+    "address": "1281 Distribution Pkwy, New York, NY",
+    "location": [
+      -74.006,
+      40.7128
+    ],
+    "city": "New York",
+    "region": "NY",
+    "general": true
+  },
+  {
+    "warehouse_id": "3887b075-d3d0-5efb-8983-77c057ba600a",
+    "address": "4690 Distribution Pkwy, Toronto, ON",
+    "location": [
+      -79.3832,
+      43.6532
+    ],
+    "city": "Toronto",
+    "region": "ON",
+    "general": true
+  },
+  {
+    "warehouse_id": "e2a9ae6a-6ca7-500e-abdf-ba019ade1dc2",
+    "address": "704 Distribution Pkwy, Charleston, WV",
+    "location": [
+      -81.6326,
+      38.3498
+    ],
+    "city": "Charleston",
+    "region": "WV",
+    "general": false
+  },
+  {
+    "warehouse_id": "d1448f75-2022-5927-a20b-f6f577290ceb",
+    "address": "6496 Distribution Pkwy, Vancouver, BC",
+    "location": [
+      -123.1207,
+      49.2827
+    ],
+    "city": "Vancouver",
+    "region": "BC",
+    "general": false
+  },
+  {
+    "warehouse_id": "19277c0a-3a78-5bd7-addc-3caf4db46f14",
+    "address": "5443 Distribution Pkwy, Guadalajara, JAL",
+    "location": [
+      -103.3496,
+      20.6597
+    ],
+    "city": "Guadalajara",
+    "region": "JAL",
+    "general": false
+  },
+  {
+    "warehouse_id": "9ea04bb8-d356-5b25-aa07-1a1b4427eeb4",
+    "address": "4538 Distribution Pkwy, Pittsburgh, PA",
+    "location": [
+      -79.9959,
+      40.4406
+    ],
+    "city": "Pittsburgh",
+    "region": "PA",
+    "general": false
+  },
+  {
+    "warehouse_id": "94f02e4c-4d0e-5c63-ac3b-4b62f53c61d7",
+    "address": "9527 Distribution Pkwy, Hershey, PA",
+    "location": [
+      -76.6502,
+      40.2859
+    ],
+    "city": "Hershey",
+    "region": "PA",
+    "general": false
+  },
+  {
+    "warehouse_id": "3d912861-c1e5-599b-842f-ca7a02ce3a8d",
+    "address": "4786 Distribution Pkwy, Boston, MA",
+    "location": [
+      -71.0589,
+      42.3601
+    ],
+    "city": "Boston",
+    "region": "MA",
+    "general": false
+  },
+  {
+    "warehouse_id": "ca6159aa-3636-566c-96f3-ee1a82ba73ab",
+    "address": "7377 Distribution Pkwy, Portland, ME",
+    "location": [
+      -70.2568,
+      43.6615
+    ],
+    "city": "Portland",
+    "region": "ME",
+    "general": false
+  },
+  {
+    "warehouse_id": "3a8a1a43-44eb-5134-ad7b-c0698c9e7bac",
+    "address": "7391 Distribution Pkwy, Burlington, VT",
+    "location": [
+      -73.2121,
+      44.4759
+    ],
+    "city": "Burlington",
+    "region": "VT",
+    "general": false
+  },
+  {
+    "warehouse_id": "9e59e784-9a98-5eea-9187-d47f6ada6d68",
+    "address": "1613 Distribution Pkwy, Detroit, MI",
+    "location": [
+      -83.0458,
+      42.3314
+    ],
+    "city": "Detroit",
+    "region": "MI",
+    "general": false
+  },
+  {
+    "warehouse_id": "0215a3fd-f6c3-5272-a3d9-215dd0173d0b",
+    "address": "7727 Distribution Pkwy, Green Bay, WI",
+    "location": [
+      -88.0198,
+      44.5133
+    ],
+    "city": "Green Bay",
+    "region": "WI",
+    "general": false
+  },
+  {
+    "warehouse_id": "28bfc2be-8c2c-5576-b69c-d074a27c5b54",
+    "address": "2659 Distribution Pkwy, Nashville, TN",
+    "location": [
+      -86.7816,
+      36.1627
+    ],
+    "city": "Nashville",
+    "region": "TN",
+    "general": false
+  },
+  {
+    "warehouse_id": "17d6719d-c78b-5428-860d-1b95c72df566",
+    "address": "9484 Distribution Pkwy, Louisville, KY",
+    "location": [
+      -85.7585,
+      38.2527
+    ],
+    "city": "Louisville",
+    "region": "KY",
+    "general": false
+  },
+  {
+    "warehouse_id": "611e3547-dd50-51e6-b40c-2a988b83861b",
+    "address": "2707 Distribution Pkwy, Memphis, TN",
+    "location": [
+      -90.049,
+      35.1495
+    ],
+    "city": "Memphis",
+    "region": "TN",
+    "general": false
+  },
+  {
+    "warehouse_id": "d381a97e-febf-537e-a7cd-81fbd896f33c",
+    "address": "1488 Distribution Pkwy, Vidalia, GA",
+    "location": [
+      -82.4135,
+      32.2177
+    ],
+    "city": "Vidalia",
+    "region": "GA",
+    "general": false
+  },
+  {
+    "warehouse_id": "ce890224-1265-5ef2-87bb-7f4d9f1ae243",
+    "address": "811 Distribution Pkwy, Miami, FL",
+    "location": [
+      -80.1918,
+      25.7617
+    ],
+    "city": "Miami",
+    "region": "FL",
+    "general": false
+  },
+  {
+    "warehouse_id": "85507d37-7e65-5b72-8387-adf26d29d360",
+    "address": "2938 Distribution Pkwy, New Orleans, LA",
+    "location": [
+      -90.0715,
+      29.9511
+    ],
+    "city": "New Orleans",
+    "region": "LA",
+    "general": false
+  },
+  {
+    "warehouse_id": "2eea4acf-8dd6-59e1-a9e5-8ccfabdb17e2",
+    "address": "8319 Distribution Pkwy, Omaha, NE",
+    "location": [
+      -95.9345,
+      41.2565
+    ],
+    "city": "Omaha",
+    "region": "NE",
+    "general": false
+  },
+  {
+    "warehouse_id": "d0c149e2-ca91-5397-9881-ffa601bb6406",
+    "address": "2905 Distribution Pkwy, Des Moines, IA",
+    "location": [
+      -93.625,
+      41.5868
+    ],
+    "city": "Des Moines",
+    "region": "IA",
+    "general": false
+  },
+  {
+    "warehouse_id": "05dcdd38-e968-5027-917d-c52358c437d3",
+    "address": "4152 Distribution Pkwy, Wichita, KS",
+    "location": [
+      -97.3375,
+      37.6872
+    ],
+    "city": "Wichita",
+    "region": "KS",
+    "general": false
+  },
+  {
+    "warehouse_id": "8656c935-1918-5f90-b0c4-b29117aabeb8",
+    "address": "5766 Distribution Pkwy, Honolulu, HI",
+    "location": [
+      -157.8583,
+      21.3069
+    ],
+    "city": "Honolulu",
+    "region": "HI",
+    "general": false
+  },
+  {
+    "warehouse_id": "26d02ec8-de5e-5b8e-881c-7817f5b4ffe6",
+    "address": "9269 Distribution Pkwy, Anchorage, AK",
+    "location": [
+      -149.9003,
+      61.2181
+    ],
+    "city": "Anchorage",
+    "region": "AK",
+    "general": false
+  },
+  {
+    "warehouse_id": "6c450af8-dfb0-57f3-8582-0890b0486555",
+    "address": "1693 Distribution Pkwy, Napa, CA",
+    "location": [
+      -122.2869,
+      38.2975
+    ],
+    "city": "Napa",
+    "region": "CA",
+    "general": false
+  },
+  {
+    "warehouse_id": "a2720269-2267-5d47-8127-0fd210c46b6c",
+    "address": "5728 Distribution Pkwy, Fresno, CA",
+    "location": [
+      -119.7726,
+      36.7378
+    ],
+    "city": "Fresno",
+    "region": "CA",
+    "general": false
+  },
+  {
+    "warehouse_id": "f2e4971c-a210-5128-9500-963b5e63cee1",
+    "address": "7037 Distribution Pkwy, Albuquerque, NM",
+    "location": [
+      -106.6504,
+      35.0844
+    ],
+    "city": "Albuquerque",
+    "region": "NM",
+    "general": false
+  },
+  {
+    "warehouse_id": "d718c907-beec-51e2-b22c-9893feffd0d5",
+    "address": "1264 Distribution Pkwy, Boise, ID",
+    "location": [
+      -116.2023,
+      43.615
+    ],
+    "city": "Boise",
+    "region": "ID",
+    "general": false
+  },
+  {
+    "warehouse_id": "aa8fad4f-ff52-5bdf-809c-5b8359e6c865",
+    "address": "3219 Distribution Pkwy, Calgary, AB",
+    "location": [
+      -114.0719,
+      51.0447
+    ],
+    "city": "Calgary",
+    "region": "AB",
+    "general": false
+  }
+]

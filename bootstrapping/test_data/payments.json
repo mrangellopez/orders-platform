@@ -1,0 +1,362 @@
+[
+  {
+    "payment_id": "9c6c6415-b057-5dfe-9a3f-44d21da9f0d9",
+    "external_payment_id": "ab87af8a-3b07-56f5-ac84-af091e1f87ce",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "SETTLED",
+    "amount": "173.14",
+    "description": "Payment for order 28ef25b7-1644-58b3-a4d0-97705252ae3b",
+    "created_at": "2026-06-28T16:00:00+00:00"
+  },
+  {
+    "payment_id": "2bd671aa-9147-571f-9396-b51582a5afda",
+    "external_payment_id": "00d8906b-5450-54de-94ea-ff166c89d726",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "SETTLED",
+    "amount": "147.73",
+    "description": "Payment for order 3c745f14-4c92-5efb-8aa4-0cf90b3766c5",
+    "created_at": "2026-06-22T09:00:00+00:00"
+  },
+  {
+    "payment_id": "9418356e-cb5c-507e-a358-1f5981d81602",
+    "external_payment_id": "fd261019-3a54-5eb7-9031-f9c90f20c266",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "CANCELLED",
+    "amount": "66.27",
+    "description": "Payment for order a90575c5-50c0-5c5b-9d59-78b1ab3a0a13",
+    "created_at": "2026-06-18T10:00:00+00:00"
+  },
+  {
+    "payment_id": "1c20e16e-fc2b-599f-8d16-72a8f26beb87",
+    "external_payment_id": "dd8fb6b9-be40-5e8d-bcbb-fdd85945587e",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "FAILED",
+    "amount": "112.83",
+    "description": "Payment for order e2dd2292-da00-5351-85eb-fcd4ec0d0136",
+    "created_at": "2026-06-16T15:00:00+00:00"
+  },
+  {
+    "payment_id": "7fcd679c-a15b-51a7-810f-35a14a306ddb",
+    "external_payment_id": "0cdb95d5-c153-503f-a2bf-8a6b3b2648c2",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "SETTLED",
+    "amount": "713.78",
+    "description": "Payment for order 1a8885ea-da4b-5da4-8ca8-125f0834e122",
+    "created_at": "2026-06-14T16:00:00+00:00"
+  },
+  {
+    "payment_id": "e8eef67d-c985-5a5a-8506-a5aefe6b19e6",
+    "external_payment_id": "03c91aba-e014-5452-9385-cb21e7c9a924",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "SETTLED",
+    "amount": "201.85",
+    "description": "Payment for order d6d55c90-8280-5d63-917c-638d71c6d59e",
+    "created_at": "2026-06-11T05:00:00+00:00"
+  },
+  {
+    "payment_id": "bf428fac-2187-5881-899d-fc84c74bf977",
+    "external_payment_id": "fc8ddf20-85f0-532a-a4cc-9609179c6207",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "SETTLED",
+    "amount": "453.56",
+    "description": "Payment for order 29acaf43-b1ce-53a0-9435-28adb8c369bc",
+    "created_at": "2026-06-07T11:00:00+00:00"
+  },
+  {
+    "payment_id": "1fcb3bf1-0894-5931-a569-6a0d0241324e",
+    "external_payment_id": "6ba690c9-fe9b-532b-beb3-c3e04fbb4dde",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "CANCELLED",
+    "amount": "230.51",
+    "description": "Payment for order 85cddca8-4875-5af4-8dc7-91bad7696d4a",
+    "created_at": "2026-06-03T07:00:00+00:00"
+  },
+  {
+    "payment_id": "71842b07-01c7-5764-868e-afea2dc585ab",
+    "external_payment_id": "5f154680-378c-577a-bf5c-9675ef2539ab",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "FAILED",
+    "amount": "141.08",
+    "description": "Payment for order 2eacdcf3-ff01-5657-b63e-73066f15bded",
+    "created_at": "2026-05-28T13:00:00+00:00"
+  },
+  {
+    "payment_id": "d5da9c20-c490-5124-b7fb-9b83ffa9edad",
+    "external_payment_id": "cf0a9fdf-269f-5e96-99f3-dfbe9353a680",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "SETTLED",
+    "amount": "487.80",
+    "description": "Payment for order 04524d59-0e25-5cdf-8297-ba3174446da8",
+    "created_at": "2026-05-23T05:00:00+00:00"
+  },
+  {
+    "payment_id": "b047888f-b747-5678-892a-a3f26b8338de",
+    "external_payment_id": "bd9853df-f56e-523c-af1e-8318608b8221",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "SETTLED",
+    "amount": "200.57",
+    "description": "Payment for order b5c352a2-e16c-544e-9bd4-a89e69a975f9",
+    "created_at": "2026-05-18T08:00:00+00:00"
+  },
+  {
+    "payment_id": "c6fbddc3-209b-5a2a-bc6a-7d2cc1a3957e",
+    "external_payment_id": "303ce4d5-85b5-5f43-bf93-759f72faddb1",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "SETTLED",
+    "amount": "125.62",
+    "description": "Payment for order 819c09c2-4c40-5a39-a3de-67761247201a",
+    "created_at": "2026-05-12T10:00:00+00:00"
+  },
+  {
+    "payment_id": "25b105bf-3cc0-5021-b716-63132f594549",
+    "external_payment_id": "1c859d9c-3a0d-548b-833b-0e35129baba2",
+    "customer_id": "7bb2e42e-1fc3-5c5a-9a51-f0412d71f287",
+    "status": "SETTLED",
+    "amount": "660.00",
+    "description": "Payment for order a5bf9214-6d87-50ab-a89a-ec96ffb82551",
+    "created_at": "2026-05-19T17:00:00+00:00"
+  },
+  {
+    "payment_id": "4f99de16-f20a-54b6-851f-a7c5a3d920ad",
+    "external_payment_id": "c00156f5-f38f-5dbb-917b-13c22d03d14b",
+    "customer_id": "a8eeb16b-ef9f-5353-a2cc-bb1bbbaf0052",
+    "status": "SETTLED",
+    "amount": "408.86",
+    "description": "Payment for order 8f8ba501-9583-53bf-8d11-0dafb4ceb2b8",
+    "created_at": "2026-06-26T12:00:00+00:00"
+  },
+  {
+    "payment_id": "e711c1aa-64f6-5d39-bee5-b004498e3f8b",
+    "external_payment_id": "e6e29dad-bebc-5a36-81ff-d081f5a517ab",
+    "customer_id": "a8eeb16b-ef9f-5353-a2cc-bb1bbbaf0052",
+    "status": "SETTLED",
+    "amount": "65.84",
+    "description": "Payment for order 376b119b-0f88-5774-a73a-d885c0ad63f3",
+    "created_at": "2026-06-23T15:00:00+00:00"
+  },
+  {
+    "payment_id": "6ef564ea-4051-58f3-90f7-c64eba436ec9",
+    "external_payment_id": "5211a72b-6700-501e-9323-9ccc116387c9",
+    "customer_id": "a8eeb16b-ef9f-5353-a2cc-bb1bbbaf0052",
+    "status": "REFUNDED",
+    "amount": "162.42",
+    "description": "Payment for order dcd071d2-f06f-5650-baf2-822f6988daeb",
+    "created_at": "2026-06-21T07:00:00+00:00"
+  },
+  {
+    "payment_id": "bcd53941-9a7c-5a54-a780-dfaefa3ad7aa",
+    "external_payment_id": "4b1b3f26-20e7-5a2a-be91-fb0cea4e8221",
+    "customer_id": "5b3dd12a-9746-509a-8fdb-fe401fb584da",
+    "status": "SETTLED",
+    "amount": "374.20",
+    "description": "Payment for order 20408d78-e084-5990-a37f-c65f5ccf40cf",
+    "created_at": "2026-06-25T21:00:00+00:00"
+  },
+  {
+    "payment_id": "84ea5bda-8570-510b-97e0-95bada7f4655",
+    "external_payment_id": "dad3e70f-6b76-52b2-b3a2-042203d88900",
+    "customer_id": "5b3dd12a-9746-509a-8fdb-fe401fb584da",
+    "status": "SETTLED",
+    "amount": "126.87",
+    "description": "Payment for order d5e5fce8-5337-5e71-86d4-a00d41de5feb",
+    "created_at": "2026-06-25T03:00:00+00:00"
+  },
+  {
+    "payment_id": "31b9b118-51bd-5736-8ac8-8ff53462465c",
+    "external_payment_id": "c5ee2fd2-e516-5299-b316-abd23362f3ae",
+    "customer_id": "5b3dd12a-9746-509a-8fdb-fe401fb584da",
+    "status": "REFUNDED",
+    "amount": "432.51",
+    "description": "Payment for order a0c1967f-a861-5b17-920d-8892cb378ff5",
+    "created_at": "2026-06-20T09:00:00+00:00"
+  },
+  {
+    "payment_id": "93290e8c-c0a7-506b-9d89-50d822fd149a",
+    "external_payment_id": "d3ef6a68-b6e2-5eca-9104-de126c02de98",
+    "customer_id": "6ecb93d6-e97c-51c2-b89e-fe938a905a91",
+    "status": "SETTLED",
+    "amount": "448.64",
+    "description": "Payment for order 75123437-6905-5469-87e7-9095d72a3070",
+    "created_at": "2026-06-28T06:00:00+00:00"
+  },
+  {
+    "payment_id": "f5c60bf5-c52e-5b1e-a52b-e277d31bfad4",
+    "external_payment_id": "51a28140-f832-511d-8211-36c93b6b8ba8",
+    "customer_id": "6ecb93d6-e97c-51c2-b89e-fe938a905a91",
+    "status": "SETTLED",
+    "amount": "436.06",
+    "description": "Payment for order 79c22511-3080-5a9d-bbd3-22e2797fb097",
+    "created_at": "2026-06-22T22:00:00+00:00"
+  },
+  {
+    "payment_id": "8a5be2e4-80fc-563b-ae4d-d99739dc014a",
+    "external_payment_id": "40c8eaf9-01b5-575f-8034-e85b9e3421f8",
+    "customer_id": "6ecb93d6-e97c-51c2-b89e-fe938a905a91",
+    "status": "REFUNDED",
+    "amount": "308.85",
+    "description": "Payment for order edf35552-db8c-5f8c-830f-0b32b35e7cb8",
+    "created_at": "2026-06-22T01:00:00+00:00"
+  },
+  {
+    "payment_id": "3674a281-c990-5ade-a146-fc567ea2bd77",
+    "external_payment_id": "c87b5ce0-6297-5320-ab93-a8bd15c307a2",
+    "customer_id": "f757aaf7-6b7f-5620-803f-887edab4d289",
+    "status": "SETTLED",
+    "amount": "68.71",
+    "description": "Payment for order 6672b189-fc97-516e-a4f3-bb274ffbb605",
+    "created_at": "2026-06-27T08:00:00+00:00"
+  },
+  {
+    "payment_id": "b5559b6c-46ce-5f89-a027-ab6568275aec",
+    "external_payment_id": "f3c1367c-c66e-5a51-b188-be4860c6d496",
+    "customer_id": "f757aaf7-6b7f-5620-803f-887edab4d289",
+    "status": "SETTLED",
+    "amount": "163.37",
+    "description": "Payment for order be7736e6-03ce-50e3-aeea-5c27e4e7a556",
+    "created_at": "2026-06-24T02:00:00+00:00"
+  },
+  {
+    "payment_id": "a1413e1f-cda7-5581-8fbe-f8b63fb435e7",
+    "external_payment_id": "0bd9898d-e7f4-5edf-acf2-87b720f963df",
+    "customer_id": "f757aaf7-6b7f-5620-803f-887edab4d289",
+    "status": "REFUNDED",
+    "amount": "408.14",
+    "description": "Payment for order 26cb93fa-3d52-5df9-b0b8-e34177d9a0f3",
+    "created_at": "2026-06-22T14:00:00+00:00"
+  },
+  {
+    "payment_id": "1bc0d735-fed3-552d-bf28-b5b84cd54872",
+    "external_payment_id": "a6d0dfcf-8910-59c3-a8c4-83f6b4fe3d64",
+    "customer_id": "4bf28785-4484-55e4-9834-ef538dc0ae8b",
+    "status": "SETTLED",
+    "amount": "6.81",
+    "description": "Payment for order c20edc63-c07a-5322-b726-65ea92fd4a7a",
+    "created_at": "2026-06-26T21:00:00+00:00"
+  },
+  {
+    "payment_id": "29bd21ae-81ee-574f-bec7-53586ba823a7",
+    "external_payment_id": "61bd6fde-5d95-5232-87e9-4ac29ef4ae9d",
+    "customer_id": "4bf28785-4484-55e4-9834-ef538dc0ae8b",
+    "status": "SETTLED",
+    "amount": "365.62",
+    "description": "Payment for order 46353c48-f51d-5235-8ee1-db675d307eb1",
+    "created_at": "2026-06-24T10:00:00+00:00"
+  },
+  {
+    "payment_id": "5dd95fc8-1768-5dc7-affe-202648d89be1",
+    "external_payment_id": "d457ea15-1864-5190-9b11-2dd67823b77e",
+    "customer_id": "4bf28785-4484-55e4-9834-ef538dc0ae8b",
+    "status": "REFUNDED",
+    "amount": "68.90",
+    "description": "Payment for order 2fe6cce2-b665-58f6-8f70-ca85ce2aa81a",
+    "created_at": "2026-06-20T10:00:00+00:00"
+  },
+  {
+    "payment_id": "0445f868-bac4-584c-af0c-9c17ed7c1f8a",
+    "external_payment_id": "7dbbd115-0cd2-5c22-91c5-41ab95c4d159",
+    "customer_id": "582453f0-8b1f-5bf6-b205-9907b5eb0c20",
+    "status": "SETTLED",
+    "amount": "38.40",
+    "description": "Payment for order 847357c4-2e30-5c4c-990d-ace5125d5f39",
+    "created_at": "2026-06-26T02:00:00+00:00"
+  },
+  {
+    "payment_id": "964ef4cb-1827-5fee-9f86-8f0d7b582ab6",
+    "external_payment_id": "a1e31989-574a-52ff-adb8-a8a072a486fd",
+    "customer_id": "582453f0-8b1f-5bf6-b205-9907b5eb0c20",
+    "status": "SETTLED",
+    "amount": "93.17",
+    "description": "Payment for order 9560d17a-5edf-5338-ac79-9d1d893d6a85",
+    "created_at": "2026-06-25T02:00:00+00:00"
+  },
+  {
+    "payment_id": "1e59a3e7-6167-570e-896d-c06652996297",
+    "external_payment_id": "f3ae407e-a441-5d06-9fbc-fb7a83bac221",
+    "customer_id": "582453f0-8b1f-5bf6-b205-9907b5eb0c20",
+    "status": "REFUNDED",
+    "amount": "34.08",
+    "description": "Payment for order 58f1a33d-0ac4-5bc8-b505-44eea719e920",
+    "created_at": "2026-06-20T04:00:00+00:00"
+  },
+  {
+    "payment_id": "853df68d-02ac-5c96-83c3-dbf3061c30e7",
+    "external_payment_id": "edccd896-d7d3-54bd-813b-dcf1610dba27",
+    "customer_id": "14b7112a-5298-5589-9daf-f2d3a01a651c",
+    "status": "SETTLED",
+    "amount": "167.27",
+    "description": "Payment for order f1abecd0-f663-5c6e-b423-0b0bb3f0226b",
+    "created_at": "2026-06-28T07:00:00+00:00"
+  },
+  {
+    "payment_id": "db3b9b42-c525-554e-88a4-0c4dd8e1cc3b",
+    "external_payment_id": "d59ec2cd-1c87-5d3b-9699-3aadf198e10e",
+    "customer_id": "14b7112a-5298-5589-9daf-f2d3a01a651c",
+    "status": "SETTLED",
+    "amount": "131.54",
+    "description": "Payment for order f60bc258-a77b-530e-acd1-261127087a44",
+    "created_at": "2026-06-23T05:00:00+00:00"
+  },
+  {
+    "payment_id": "658d35bf-6bdd-5c0d-9af8-752c44668a2d",
+    "external_payment_id": "ee0f0567-ac7c-5e7c-835e-45fa75e79a6b",
+    "customer_id": "14b7112a-5298-5589-9daf-f2d3a01a651c",
+    "status": "REFUNDED",
+    "amount": "31.96",
+    "description": "Payment for order c7fbe416-2b00-579d-bb95-9e4a43f6f42f",
+    "created_at": "2026-06-22T07:00:00+00:00"
+  },
+  {
+    "payment_id": "5c48fd0a-7eb8-523e-bd6a-51ac954acc24",
+    "external_payment_id": "f341d9eb-1ae2-5cbe-963a-139dc1406162",
+    "customer_id": "4b4e0d4d-5217-5b26-b3b7-2aa47d730930",
+    "status": "SETTLED",
+    "amount": "845.60",
+    "description": "Payment for order 481ccc7e-50cb-55d2-9923-9b7ed37b40f5",
+    "created_at": "2026-06-28T07:00:00+00:00"
+  },
+  {
+    "payment_id": "c3ee298d-6cec-53e4-b589-66dad5e42698",
+    "external_payment_id": "fb3bf4f7-35e3-55dc-808a-8cc387616944",
+    "customer_id": "4b4e0d4d-5217-5b26-b3b7-2aa47d730930",
+    "status": "SETTLED",
+    "amount": "74.28",
+    "description": "Payment for order ce5b216e-e712-5654-ab4f-d2e389284959",
+    "created_at": "2026-06-24T15:00:00+00:00"
+  },
+  {
+    "payment_id": "5ae9bbc5-fdc8-5942-b3dc-390b5081b9b1",
+    "external_payment_id": "bef0f6d1-bcb0-525a-8555-90bfc16dcf05",
+    "customer_id": "4b4e0d4d-5217-5b26-b3b7-2aa47d730930",
+    "status": "REFUNDED",
+    "amount": "362.81",
+    "description": "Payment for order 945bcc9f-bfbd-5df0-81d3-8471ddb77c9b",
+    "created_at": "2026-06-22T10:00:00+00:00"
+  },
+  {
+    "payment_id": "b28a4cdc-8aa9-54bf-a247-b6433d8e52e4",
+    "external_payment_id": "9678e235-e8d5-5736-9022-67e16db70ed4",
+    "customer_id": "e62810d5-1729-5cd3-8bfc-9b604dd2c3d4",
+    "status": "SETTLED",
+    "amount": "87.12",
+    "description": "Payment for order d595d04f-75c7-5d6a-a4c9-c3cfa68c6b47",
+    "created_at": "2026-06-27T10:00:00+00:00"
+  },
+  {
+    "payment_id": "f68709fb-5d4b-537f-b938-d67f26e7663d",
+    "external_payment_id": "e690de78-d677-535e-872b-3cd0388ff956",
+    "customer_id": "e62810d5-1729-5cd3-8bfc-9b604dd2c3d4",
+    "status": "SETTLED",
+    "amount": "212.50",
+    "description": "Payment for order 52572aab-e716-5154-b02b-25f45efc7cb5",
+    "created_at": "2026-06-23T05:00:00+00:00"
+  },
+  {
+    "payment_id": "ac7d534f-7e7a-561b-b202-bc159068a874",
+    "external_payment_id": "bb50b1a1-26d3-5049-b4f3-7b967a0f6578",
+    "customer_id": "e62810d5-1729-5cd3-8bfc-9b604dd2c3d4",
+    "status": "REFUNDED",
+    "amount": "357.72",
+    "description": "Payment for order b9cca9c5-ec3f-537f-beeb-6db33c3e3cba",
+    "created_at": "2026-06-20T07:00:00+00:00"
+  }
+]
