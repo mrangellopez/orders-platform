@@ -8,6 +8,7 @@ keeps inventory and money consistent even when things fail partway through.
 Built with **FastAPI** (Python) on top of **PostgreSQL + PostGIS** (Postgres with geospatial
 superpowers). Geocoding and payments are external services, accessed through thin, swappable clients.
 
+This repo can be found at https://github.com/mrangellopez/orders-platform/
 ---
 
 ## Running it
